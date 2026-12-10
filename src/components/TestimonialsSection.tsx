@@ -74,7 +74,7 @@ export default function TestimonialsSection() {
     <section
       ref={sectionRef}
       id="stories"
-      className="relative py-14 sm:py-20 bg-[#F7F3EE] text-[#22070E] overflow-hidden border-t border-[#9B203B]/10"
+      className="relative py-14 sm:py-10 bg-[#F7F3EE] text-[#22070E] overflow-hidden border-t border-[#9B203B]/10"
     >
       {/* Delicate Orbital Curve & Glowing Rose Dot */}
       <svg
@@ -135,109 +135,130 @@ export default function TestimonialsSection() {
             </div>
           </div>
 
-          {/* Right Column: Slanted Deep Wine-Burgundy Quote Card */}
+          {/* Right Column: Horizontal Sliding Deep Wine-Burgundy Quote Cards */}
           <div
             className={`lg:col-span-8 transition-all duration-700 ease-out ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
               }`}
             style={{ transitionDelay: isVisible ? "120ms" : "0ms" }}
           >
-            <div className="relative rounded-[28px] lg:rounded-l-[40px] lg:rounded-r-[28px] overflow-hidden bg-gradient-to-br from-[#3A0716] via-[#530D22] to-[#7A1632] text-white shadow-[0_28px_60px_-16px_rgba(59,11,26,0.45)] p-7 sm:p-10 lg:pl-16 lg:pr-12 lg:py-11">
-              {/* Translucent Glass Wave Accents at Bottom Right */}
-              <div className="absolute -bottom-16 -right-12 w-64 h-64 rounded-full bg-white/[0.06] border border-white/15 pointer-events-none" />
-              <div className="absolute -bottom-24 right-10 w-56 h-56 rounded-full bg-white/[0.04] border border-white/10 pointer-events-none" />
-
-              {/* Subtle Top-Left Ambient Glow */}
+            <div className="relative rounded-[28px] lg:rounded-l-[40px] lg:rounded-r-[28px] overflow-hidden shadow-[0_28px_60px_-16px_rgba(59,11,26,0.45)]">
+              {/* Sliding Track */}
               <div
-                className="absolute -top-20 -left-16 w-64 h-64 rounded-full blur-3xl pointer-events-none"
-                style={{ background: "radial-gradient(circle, rgba(207,69,92,0.3), transparent 70%)" }}
-              />
-
-              {/* Top Row inside Card */}
-              <div className="relative z-10 flex flex-wrap items-start justify-between gap-4 mb-6">
-                <div className="flex flex-wrap items-center gap-3.5">
-                  <div className="flex items-center gap-1 text-white text-sm">
-                    <span>★</span>
-                    <span>★</span>
-                    <span>★</span>
-                    <span>★</span>
-                    <span>★</span>
-                  </div>
-                  <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full border border-white/30 bg-white/10 backdrop-blur-md text-[11px] font-medium text-white">
-                    <svg className="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
-                    </svg>
-                    <span>{current.feature}</span>
-                  </span>
-                </div>
-
-                <div className="hidden sm:block text-right text-[8.5px] font-semibold uppercase tracking-[0.22em] text-white/60 leading-relaxed">
-                  <p>LOVE TRAVELS</p>
-                  <p>IN HIGH DEFINITION</p>
-                </div>
-              </div>
-
-              {/* Center Quote with Flanking Left / Right Arrows */}
-              <div className="relative z-10 flex items-center gap-4 sm:gap-6 my-4">
-                <button
-                  type="button"
-                  onClick={handlePrev}
-                  aria-label="Previous testimonial"
-                  className="hidden sm:flex w-10 h-10 rounded-full border border-white/30 bg-white/5 hover:bg-white/20 text-white items-center justify-center shrink-0 transition-all cursor-pointer"
-                >
-                  &lsaquo;
-                </button>
-
-                <blockquote className="font-serif italic text-xl sm:text-2xl lg:text-[27px] text-white leading-[1.45] flex-1">
-                  &ldquo;{current.quote}&rdquo;
-                </blockquote>
-
-                <button
-                  type="button"
-                  onClick={handleNext}
-                  aria-label="Next testimonial"
-                  className="hidden sm:flex w-10 h-10 rounded-full border border-white/30 bg-white/5 hover:bg-white/20 text-white items-center justify-center shrink-0 transition-all cursor-pointer"
-                >
-                  &rsaquo;
-                </button>
-              </div>
-
-              {/* Bottom Author Row */}
-              <div className="relative z-10 mt-8 pt-4 flex items-center justify-between gap-4">
-                <div className="flex items-center gap-3.5">
-                  <div className="w-12 h-12 rounded-full bg-[#F7F3EE] text-[#3B0B1A] flex items-center justify-center font-serif text-sm font-semibold shadow-md shrink-0">
-                    {current.initials}
-                  </div>
-                  <div>
-                    <p className="font-serif text-base font-semibold text-white leading-tight">
-                      {current.name}
-                    </p>
-                    <p className="text-xs text-white/70 mt-0.5">{current.role}</p>
-                  </div>
-                </div>
-
-                {/* Mobile Prev/Next */}
-                <div className="flex sm:hidden items-center gap-2">
-                  <button
-                    type="button"
-                    onClick={handlePrev}
-                    className="w-8 h-8 rounded-full border border-white/30 bg-white/10 text-white flex items-center justify-center"
+                className="flex transition-transform duration-600 ease-[cubic-bezier(0.22,1,0.36,1)]"
+                style={{ transform: `translateX(-${activeIndex * 100}%)` }}
+              >
+                {TESTIMONIALS.map((item) => (
+                  <div
+                    key={item.id}
+                    className="w-full shrink-0 relative bg-gradient-to-br from-[#3A0716] via-[#530D22] to-[#7A1632] text-white p-7 sm:p-10 lg:pl-16 lg:pr-12 lg:py-11 overflow-hidden"
                   >
-                    &lsaquo;
-                  </button>
-                  <button
-                    type="button"
-                    onClick={handleNext}
-                    className="w-8 h-8 rounded-full border border-white/30 bg-white/10 text-white flex items-center justify-center"
-                  >
-                    &rsaquo;
-                  </button>
-                </div>
+                    {/* Translucent Glass Wave Accents at Bottom Right */}
+                    <div className="absolute -bottom-16 -right-12 w-64 h-64 rounded-full bg-white/[0.06] border border-white/15 pointer-events-none" />
+                    <div className="absolute -bottom-24 right-10 w-56 h-56 rounded-full bg-white/[0.04] border border-white/10 pointer-events-none" />
 
-                <div className="hidden sm:block text-right text-[8.5px] font-semibold uppercase tracking-[0.22em] text-white/55 leading-relaxed">
-                  <p>DIFFERENT</p>
-                  <p>CITIES</p>
-                  <p>SAME US</p>
-                </div>
+                    {/* Subtle Top-Left Ambient Glow */}
+                    <div
+                      className="absolute -top-20 -left-16 w-64 h-64 rounded-full blur-3xl pointer-events-none"
+                      style={{
+                        background:
+                          "radial-gradient(circle, rgba(207,69,92,0.3), transparent 70%)",
+                      }}
+                    />
+
+                    {/* Top Row inside Card */}
+                    <div className="relative z-10 flex flex-wrap items-start justify-between gap-4 mb-6">
+                      <div className="flex flex-wrap items-center gap-3.5">
+                        <div className="flex items-center gap-1 text-white text-sm">
+                          <span>★</span>
+                          <span>★</span>
+                          <span>★</span>
+                          <span>★</span>
+                          <span>★</span>
+                        </div>
+                        <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full border border-white/30 bg-white/10 backdrop-blur-md text-[11px] font-medium text-white">
+                          <svg className="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path
+                              strokeLinecap="round"
+                              strokeLinejoin="round"
+                              strokeWidth={2}
+                              d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"
+                            />
+                          </svg>
+                          <span>{item.feature}</span>
+                        </span>
+                      </div>
+
+                      <div className="hidden sm:block text-right text-[8.5px] font-semibold uppercase tracking-[0.22em] text-white/60 leading-relaxed">
+                        <p>LOVE TRAVELS</p>
+                        <p>IN HIGH DEFINITION</p>
+                      </div>
+                    </div>
+
+                    {/* Center Quote with Flanking Left / Right Arrows */}
+                    <div className="relative z-10 flex items-center gap-4 sm:gap-6 my-4">
+                      <button
+                        type="button"
+                        onClick={handlePrev}
+                        aria-label="Previous testimonial"
+                        className="hidden sm:flex w-10 h-10 rounded-full border border-white/30 bg-white/5 hover:bg-white/20 text-white items-center justify-center shrink-0 transition-all cursor-pointer"
+                      >
+                        &lsaquo;
+                      </button>
+
+                      <blockquote className="font-sans text-base sm:text-lg lg:text-[19px] font-normal text-white/95 leading-[1.65] flex-1">
+                        &ldquo;{item.quote}&rdquo;
+                      </blockquote>
+
+                      <button
+                        type="button"
+                        onClick={handleNext}
+                        aria-label="Next testimonial"
+                        className="hidden sm:flex w-10 h-10 rounded-full border border-white/30 bg-white/5 hover:bg-white/20 text-white items-center justify-center shrink-0 transition-all cursor-pointer"
+                      >
+                        &rsaquo;
+                      </button>
+                    </div>
+
+                    {/* Bottom Author Row */}
+                    <div className="relative z-10 mt-8 pt-4 flex items-center justify-between gap-4">
+                      <div className="flex items-center gap-3.5">
+                        <div className="w-11 h-11 rounded-full bg-[#F7F3EE] text-[#3B0B1A] flex items-center justify-center font-sans text-xs font-bold shadow-md shrink-0">
+                          {item.initials}
+                        </div>
+                        <div>
+                          <p className="font-sans text-sm font-semibold text-white leading-tight">
+                            {item.name}
+                          </p>
+                          <p className="text-xs text-white/70 mt-0.5">{item.role}</p>
+                        </div>
+                      </div>
+
+                      {/* Mobile Prev/Next */}
+                      <div className="flex sm:hidden items-center gap-2">
+                        <button
+                          type="button"
+                          onClick={handlePrev}
+                          className="w-8 h-8 rounded-full border border-white/30 bg-white/10 text-white flex items-center justify-center"
+                        >
+                          &lsaquo;
+                        </button>
+                        <button
+                          type="button"
+                          onClick={handleNext}
+                          className="w-8 h-8 rounded-full border border-white/30 bg-white/10 text-white flex items-center justify-center"
+                        >
+                          &rsaquo;
+                        </button>
+                      </div>
+
+                      <div className="hidden sm:block text-right text-[8.5px] font-semibold uppercase tracking-[0.22em] text-white/55 leading-relaxed">
+                        <p>DIFFERENT</p>
+                        <p>CITIES</p>
+                        <p>SAME US</p>
+                      </div>
+                    </div>
+                  </div>
+                ))}
               </div>
             </div>
           </div>

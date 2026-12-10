@@ -8,7 +8,7 @@ export default function AppDownloadSection({ onOpenContact }: { onOpenContact: (
     <section
       ref={sectionRef}
       id="download"
-      className="relative pt-14 sm:pt-10 pb-0 bg-gradient-to-b from-[#F5E6E1]/80 via-[#FBF6F2]/90 to-[#F2E4DF] text-[#3B0B1A] overflow-hidden border-t border-[#9B203B]/10"
+      className="relative pt-10 sm:pt-5 pb-0 bg-gradient-to-b from-[#F5E6E1]/80 via-[#FBF6F2]/90 to-[#F2E4DF] text-[#3B0B1A] overflow-hidden border-t border-[#9B203B]/10"
     >
       {/* Subtle Ambient Rose Glow Behind Phones */}
       <div
@@ -45,9 +45,11 @@ export default function AppDownloadSection({ onOpenContact }: { onOpenContact: (
 
       <div className="max-w-[1380px] mx-auto px-4 sm:px-8 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-4 items-end">
-          {/* Left Side: Hand Holding Phone (Girl on QPair Call) */}
+          {/* Left Side: Hand Holding Phone (Girl on QPair Call — Slides in from Left) */}
           <div
-            className={`hidden lg:flex lg:col-span-3 ml-5 justify-center items-end transition-all duration-700 ease-out ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
+            className={`hidden lg:flex lg:col-span-3 ml-5 justify-center items-end transition-all duration-1000 ease-[cubic-bezier(0.22,1,0.36,1)] ${isVisible
+                ? "opacity-100 translate-x-0 scale-100"
+                : "opacity-0 -translate-x-20 scale-95"
               }`}
           >
             <img
@@ -121,11 +123,12 @@ export default function AppDownloadSection({ onOpenContact }: { onOpenContact: (
             </div>
           </div>
 
-          {/* Right Side: Hand Holding Phone (Boy on QPair Call) */}
+          {/* Right Side: Hand Holding Phone (Boy on QPair Call — Slides in from Right) */}
           <div
-            className={`hidden lg:flex lg:col-span-3 justify-center items-end transition-all duration-700 ease-out ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
+            className={`hidden lg:flex lg:col-span-3 justify-center items-end transition-all duration-1000 delay-150 ease-[cubic-bezier(0.22,1,0.36,1)] ${isVisible
+                ? "opacity-100 translate-x-0 scale-100"
+                : "opacity-0 translate-x-20 scale-95"
               }`}
-            style={{ transitionDelay: isVisible ? "150ms" : "0ms" }}
           >
             <img
               src="/images/qpair_hand_boy.png"
@@ -135,16 +138,18 @@ export default function AppDownloadSection({ onOpenContact }: { onOpenContact: (
           </div>
 
           {/* Mobile / Tablet Side-by-Side Hands Showcase (< lg) */}
-          <div className="lg:hidden grid grid-cols-2 gap-3 items-end pt-2">
+          <div className="lg:hidden grid grid-cols-2 gap-3 items-end pt-2 overflow-hidden">
             <img
-              src="/images/qpair_hand_girl.png"
+              src="/cmja-job_m_52d9c2a91b91_1796713833000_na1fn_bGVmdC1oYW5kLXBob25l.png"
               alt="QPair Video Call - Girl View"
-              className="w-full max-w-[210px] mx-auto h-auto object-contain drop-shadow-[0_16px_28px_rgba(59,11,26,0.16)]"
+              className={`w-full max-w-[210px] mx-auto h-auto object-contain drop-shadow-[0_16px_28px_rgba(59,11,26,0.16)] transition-all duration-1000 ease-[cubic-bezier(0.22,1,0.36,1)] ${isVisible ? "opacity-100 translate-x-0" : "opacity-0 -translate-x-12"
+                }`}
             />
             <img
               src="/images/qpair_hand_boy.png"
               alt="QPair Video Call - Boy View"
-              className="w-full max-w-[210px] mx-auto h-auto object-contain drop-shadow-[0_16px_28px_rgba(59,11,26,0.16)]"
+              className={`w-full max-w-[210px] mx-auto h-auto object-contain drop-shadow-[0_16px_28px_rgba(59,11,26,0.16)] transition-all duration-1000 delay-100 ease-[cubic-bezier(0.22,1,0.36,1)] ${isVisible ? "opacity-100 translate-x-0" : "opacity-0 translate-x-12"
+                }`}
             />
           </div>
         </div>
