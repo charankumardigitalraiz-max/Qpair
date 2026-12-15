@@ -5,7 +5,7 @@ export default function TermsPage() {
   return (
     <PolicyLayout
       title="Terms of Use"
-      subtitle={`These Terms govern your use of the SoloHearts mobile application and platform.
+      subtitle={`These Terms govern your use of the QPair mobile application and platform.
 
 Last updated: July 28, 2026`}
       icon={
@@ -19,10 +19,10 @@ Last updated: July 28, 2026`}
           body: (
             <div className="space-y-4">
               <p>
-                These Terms of Use ("Terms") establish a legal contract governing your access to the SoloHearts mobile application (referred to as the "Platform") developed and provided by Digitalraiz Creative Solutions ("SoloHearts", "Company", "we", "us", and "our"). The Company is registered under Indian corporate regulations and maintains its corporate headquarters at Bengaluru, Karnataka India, 560102. The words "you" and "your" represent the individual user accessing the Platform. By using the Platform, you acknowledge that you accept and are legally bound by these Terms.
+                These Terms of Use ("Terms") establish a legal contract governing your access to the QPair mobile application (referred to as the "Platform") developed and provided by ACROPOLIX TECHNOLOGIES PRIVATE LIMITED ("QPair", "Company", "we", "us", and "our"). The Company is registered under Indian corporate regulations and maintains its corporate headquarters at Bengaluru, Karnataka India, 560102. The words "you" and "your" represent the individual user accessing the Platform. By using the Platform, you acknowledge that you accept and are legally bound by these Terms.
               </p>
               <p>
-                These Terms are meant to be read in combination with the SoloHearts Privacy Policy and our Community Guidelines (collectively termed "Platform Policies"). These documents define the regulations and conduct standards you must follow while using our Services.
+                These Terms are meant to be read in combination with the QPair Privacy Policy and our Community Guidelines (collectively termed "Platform Policies"). These documents define the regulations and conduct standards you must follow while using our Services.
               </p>
               <p>
                 We reserve the right to modify, adjust, or replace these Terms of Use, the Privacy Policy, or the Community Guidelines at our discretion. We will send an annual notice reminding users of any modifications made to these Platform Policies. The effective dates for changes will be updated at the top of each policy. Users will receive notifications of updates via in-app alerts, which must be acknowledged to continue using our Services. Continuing to access our Services after modifications indicates your agreement to be bound by the updated terms.
@@ -55,7 +55,7 @@ Last updated: July 28, 2026`}
               <div>
                 <h4 className="font-semibold text-slate-900 mb-1">Privacy Policy:</h4>
                 <p>
-                  To provide, optimize, and introduce features, we collect profile details including your telephone number, gender, and name. We may request and store additional information. The SoloHearts Privacy Policy outlines how we gather, utilize, share, and retain your data, alongside detailing your rights and how to manage the data you provide.
+                  To provide, optimize, and introduce features, we collect profile details including your telephone number, gender, and name. We may request and store additional information. The QPair Privacy Policy outlines how we gather, utilize, share, and retain your data, alongside detailing your rights and how to manage the data you provide.
                 </p>
               </div>
             </div>
@@ -158,11 +158,11 @@ Last updated: July 28, 2026`}
                   <p><strong>Permanent Termination Causes (Indicative):</strong></p>
                   <ul className="list-disc pl-4 space-y-1 text-slate-600">
                     <li>Registering an account with an offensive username.</li>
-                    <li>Attempting to sign up using a device or telephone number blocked by SoloHearts for past violations.</li>
+                    <li>Attempting to sign up using a device or telephone number blocked by QPair for past violations.</li>
                     <li>Soliciting or advertising adult services on the Platform.</li>
                   </ul>
                   <p className="mt-2"><strong>Temporary Suspension & Enforcement:</strong></p>
-                  <p className="text-slate-600">For minor infractions (such as offensive text or language), SoloHearts reserves the right to apply a progressive restriction model:</p>
+                  <p className="text-slate-600">For minor infractions (such as offensive text or language), QPair reserves the right to apply a progressive restriction model:</p>
                   <ol className="list-decimal pl-4 space-y-1 text-slate-600">
                     <li>Immediate warning and notification to correct the behavior.</li>
                     <li>Second infraction: 24-hour account suspension.</li>
@@ -176,8 +176,8 @@ Last updated: July 28, 2026`}
                 <p>You must respect other users' rights. Do not share copyrighted, trademarked, or private media without authorization. Do not publish content that harasses users based on gender, race, religion, caste, or identity, or that incites violence.</p>
               </div>
               <div>
-                <h4 className="font-semibold text-slate-900 mb-1">e. Respecting SoloHearts's Intellectual Property Rights</h4>
-                <p>SoloHearts holds all rights to the Platform, including branding, code, visuals, and features. You are prohibited from copying, distributing, broadcasting, modifying, or reverse engineering any part of the app. You must not develop or use scraping tools, plugins, or bots to harvest data from our services.</p>
+                <h4 className="font-semibold text-slate-900 mb-1">e. Respecting QPair's Intellectual Property Rights</h4>
+                <p>QPair holds all rights to the Platform, including branding, code, visuals, and features. You are prohibited from copying, distributing, broadcasting, modifying, or reverse engineering any part of the app. You must not develop or use scraping tools, plugins, or bots to harvest data from our services.</p>
               </div>
               <div>
                 <h4 className="font-semibold text-slate-900 mb-1">f. Platform Not to be Used For Anything Unlawful or Illegal</h4>
@@ -185,18 +185,18 @@ Last updated: July 28, 2026`}
               </div>
               <div>
                 <h4 className="font-semibold text-slate-900 mb-1">g. Content Rights and Liabilities</h4>
-                <p>You retain all intellectual rights to the content you post on SoloHearts. You assume sole liability for your posts. SoloHearts may review, filter, or remove content to improve services or address guidelines violations.</p>
+                <p>You retain all intellectual rights to the content you post on QPair. You assume sole liability for your posts. QPair may review, filter, or remove content to improve services or address guidelines violations.</p>
               </div>
               <div>
                 <h4 className="font-semibold text-slate-900 mb-1">h. Third-Party Materials and Services</h4>
-                <p>Interaction with third-party sites or services accessed through SoloHearts is governed by the respective third-party policies. We assume no liability for external services.</p>
+                <p>Interaction with third-party sites or services accessed through QPair is governed by the respective third-party policies. We assume no liability for external services.</p>
               </div>
               <div>
                 <h4 className="font-semibold text-slate-900 mb-1">i. Intermediary Status and No Liability</h4>
-                <p>SoloHearts acts as an intermediary under the Indian IT Act, 2000 and the IT Rules, 2021. Our role is restricted to hosting and displaying user-generated content. We are not liable for user interactions or content, and to the extent permitted by law, assume no responsibility for direct or indirect damages.</p>
+                <p>QPair acts as an intermediary under the Indian IT Act, 2000 and the IT Rules, 2021. Our role is restricted to hosting and displaying user-generated content. We are not liable for user interactions or content, and to the extent permitted by law, assume no responsibility for direct or indirect damages.</p>
               </div>
               <div>
-                <h4 className="font-semibold text-slate-900 mb-1">j. You Will Not Attempt to Disrupt or Jeopardise SoloHearts Services</h4>
+                <h4 className="font-semibold text-slate-900 mb-1">j. You Will Not Attempt to Disrupt or Jeopardise QPair Services</h4>
                 <p>Do not probe or test system vulnerabilities, bypass security controls, or upload malware. Violators will face account suspension, data preservation, and potential reports to law enforcement agencies.</p>
               </div>
             </div>
@@ -228,7 +228,7 @@ Last updated: July 28, 2026`}
               </div>
               <div>
                 <h4 className="font-semibold text-slate-900 mb-1">Automatic Downloads and Updates:</h4>
-                <p>To use our Platform, you must download the SoloHearts mobile app and keep it updated with the latest security updates and releases.</p>
+                <p>To use our Platform, you must download the QPair mobile app and keep it updated with the latest security updates and releases.</p>
               </div>
               <div>
                 <h4 className="font-semibold text-slate-900 mb-1">What Happens If We Disagree:</h4>
@@ -236,7 +236,7 @@ Last updated: July 28, 2026`}
               </div>
               <div>
                 <h4 className="font-semibold text-slate-900 mb-1">Limitation of Liability:</h4>
-                <p>The Platform is provided on an "as-is" basis. We assume no liability for indirect, punitive, or consequential damages. Our maximum liability in any circumstance is capped at the total amount paid by the user to SoloHearts in the month preceding the claim.</p>
+                <p>The Platform is provided on an "as-is" basis. We assume no liability for indirect, punitive, or consequential damages. Our maximum liability in any circumstance is capped at the total amount paid by the user to QPair in the month preceding the claim.</p>
               </div>
               <div>
                 <h4 className="font-semibold text-slate-900 mb-1">Assignment:</h4>
@@ -255,7 +255,7 @@ Last updated: July 28, 2026`}
             <div className="space-y-4">
               <div className="bg-red-50 border border-red-200 text-red-900 rounded-2xl p-4 text-xs space-y-2">
                 <p className="font-bold text-red-955 text-sm">1. Zero-Tolerance Policy</p>
-                <p>SoloHearts strictly prohibits any material, behavior, or content that involves the exploitation or abuse of minors. We enforce a zero-tolerance policy against child sexual abuse material (CSAM) under the POCSO Act, 2012, the IT Act, 2000, and other applicable laws.</p>
+                <p>QPair strictly prohibits any material, behavior, or content that involves the exploitation or abuse of minors. We enforce a zero-tolerance policy against child sexual abuse material (CSAM) under the POCSO Act, 2012, the IT Act, 2000, and other applicable laws.</p>
               </div>
               <div>
                 <h4 className="font-semibold text-slate-900 mb-1">2. Reporting and Compliance:</h4>
@@ -283,15 +283,15 @@ Last updated: July 28, 2026`}
                 <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-xs space-y-1">
                   <p className="font-bold text-slate-900 text-sm mb-1">Grievance Officer</p>
                   <p><strong>Name:</strong> Mr. Suman Akula</p>
-                  <p><strong>Email:</strong> <a href="mailto:info@digitalraiz.com" className="text-[#CF455C] font-semibold hover:underline">info@digitalraiz.com</a></p>
-                  <p><strong>Address:</strong> SoloHearts (Digitalraiz Creative Solutions), Office #616, Manjeera Majestic Commercial, JNTU - Hitech City Road, KPHB Phase 1, Kukatpally, Hyderabad, Telangana 500072</p>
+                  <p><strong>Email:</strong> <a href="mailto:vamsi0qpair@gmail.com" className="text-[#CF455C] font-semibold hover:underline">vamsi0qpair@gmail.com</a></p>
+                  <p><strong>Address:</strong> ACROPOLIX TECHNOLOGIES PRIVATE LIMITED, H.No. 2-22-310/39/C/2, Flat No. 202, Addagutta, Bhagyanagar Colony, Hyderabad, Telangana 500072, India</p>
                   <p><strong>Office Hours:</strong> 10:30 AM to 07:00 PM</p>
                 </div>
                 {/* <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-xs space-y-1">
                   <p className="font-bold text-slate-900 text-sm mb-1">Nodal Officer</p>
                   <p><strong>Name:</strong> Mr. S. Surana</p>
-                  <p><strong>Email:</strong> <a href="mailto:nodal.officer@solohearts.app" className="text-[#CF455C] font-semibold hover:underline">nodal.officer@solohearts.app</a></p>
-                  <p><strong>Address:</strong> SoloHearts (Digitalraiz Creative Solutions) Bengaluru, Karnataka India, 560102.</p>
+                  <p><strong>Email:</strong> <a href="mailto:vamsi0qpair@gmail.com" className="text-[#CF455C] font-semibold hover:underline">vamsi0qpair@gmail.com</a></p>
+                  <p><strong>Address:</strong> ACROPOLIX TECHNOLOGIES PRIVATE LIMITED Bengaluru, Karnataka India, 560102.</p>
                   <p><strong>Office Hours:</strong> 10:30 AM to 01:00 PM</p>
                   <p className="text-slate-500 italic mt-2">Note: Nodal email is strictly reserved for law enforcement agencies. Users must use the Grievance email.</p>
                 </div> */}

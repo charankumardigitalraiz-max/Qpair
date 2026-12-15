@@ -45,28 +45,28 @@ export default function HowItWorksSection({ onOpenContact }: { onOpenContact: ()
     <section
       ref={sectionRef}
       id="vibe"
-      className="relative py-12 sm:py-16 bg-white text-[#22070E] border-y border-[#9B203B]/10 overflow-hidden"
+      className="relative py-12 sm:py-16 bg-white text-[#16072E] border-y border-[#6D00FF]/12 overflow-hidden"
     >
       <div className="max-w-[1320px] mx-auto px-4 sm:px-8 relative z-10">
         {/* Compact Header Row */}
         <div
-          className={`flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-8 border-b border-[#9B203B]/10 transition-all duration-700 ease-out ${
+          className={`flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-8 border-b border-[#6D00FF]/12 transition-all duration-700 ease-out ${
             isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
           }`}
         >
           <div className="space-y-1.5">
-            <p className="text-[10px] font-semibold uppercase tracking-[0.24em] text-[#7D5862]">
+            <p className="text-[10px] font-semibold uppercase tracking-[0.24em] text-[#6D00FF]">
               HOW QPAIR WORKS &nbsp;/&nbsp; EFFORTLESS FLOW
             </p>
-            <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold tracking-[-0.025em] text-[#22070E] leading-tight">
+            <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold tracking-[-0.025em] text-[#16072E] leading-tight">
               Three Steps to{" "}
-              <span className="font-serif italic font-semibold text-[#9B223C]">Stay Close</span>
+              <span className="font-serif italic font-semibold text-gradient-brand">Stay Close</span>
             </h2>
           </div>
 
           <button
             onClick={onOpenContact}
-            className="self-start sm:self-auto px-6 py-2.5 rounded-full bg-gradient-to-r from-[#5E0E24] via-[#8A1B34] to-[#9B223C] text-white text-xs font-semibold tracking-wide inline-flex items-center gap-2 shadow-md hover:-translate-y-0.5 transition-all cursor-pointer"
+            className="self-start sm:self-auto px-6 py-2.5 rounded-full bg-gradient-to-r from-[#FF007A] to-[#6D00FF] hover:from-[#FF1E8D] hover:to-[#7D1AFF] text-white text-xs font-semibold tracking-wide inline-flex items-center gap-2 shadow-md hover:-translate-y-0.5 transition-all cursor-pointer"
           >
             <span>Start Pairing</span>
             <span aria-hidden="true">&rarr;</span>
@@ -75,9 +75,9 @@ export default function HowItWorksSection({ onOpenContact }: { onOpenContact: ()
 
         {/* Compact Horizontal Progress Track (Desktop) */}
         <div className="hidden md:block relative mt-7 mb-4 px-12">
-          <div className="h-[2px] w-full bg-[#9B203B]/12 rounded-full overflow-hidden">
+          <div className="h-[2px] w-full bg-[#6D00FF]/12 rounded-full overflow-hidden">
             <div
-              className="h-full bg-gradient-to-r from-[#5E0E24] to-[#CF455C] transition-all duration-500 rounded-full"
+              className="h-full bg-gradient-to-r from-[#FF007A] to-[#6D00FF] transition-all duration-500 rounded-full"
               style={{ width: `${((activeStep + 1) / STEPS.length) * 100}%` }}
             />
           </div>
@@ -98,8 +98,8 @@ export default function HowItWorksSection({ onOpenContact }: { onOpenContact: ()
                   isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-5"
                 } ${
                   isActive
-                    ? "bg-[#FAF6F3] border-[#9B223C]/40 shadow-[0_14px_30px_-12px_rgba(122,24,48,0.18)]"
-                    : "bg-white border-[#9B203B]/12 hover:bg-[#FCF9F6] hover:border-[#9B203B]/25"
+                    ? "bg-[#FAF7FF] border-[#6D00FF]/40 shadow-[0_14px_30px_-12px_rgba(109,0,255,0.2)]"
+                    : "bg-white border-[#6D00FF]/12 hover:bg-[#FAF7FF] hover:border-[#6D00FF]/25"
                 }`}
               >
                 <div className="flex items-center justify-between gap-3">
@@ -107,13 +107,13 @@ export default function HowItWorksSection({ onOpenContact }: { onOpenContact: ()
                     <span
                       className={`w-8 h-8 rounded-xl flex items-center justify-center transition-colors ${
                         isActive
-                          ? "bg-gradient-to-b from-[#9B223C] to-[#741328] text-white shadow-sm"
-                          : "bg-[#9B203B]/10 text-[#8A1B34]"
+                          ? "bg-gradient-to-br from-[#FF007A] to-[#6D00FF] text-white shadow-sm"
+                          : "bg-[#6D00FF]/10 text-[#6D00FF]"
                       }`}
                     >
                       {step.icon}
                     </span>
-                    <span className="font-serif italic text-base font-semibold text-[#8A1B34]">
+                    <span className="font-serif italic text-base font-semibold text-[#6D00FF]">
                       {step.num}
                     </span>
                   </div>
@@ -121,8 +121,8 @@ export default function HowItWorksSection({ onOpenContact }: { onOpenContact: ()
                   <span
                     className={`px-2.5 py-0.5 rounded-full text-[10px] font-semibold tracking-wide ${
                       isActive
-                        ? "bg-[#9B223C] text-white"
-                        : "bg-[#F5ECE7] text-[#6B3D48]"
+                        ? "bg-gradient-to-r from-[#FF007A] to-[#6D00FF] text-white"
+                        : "bg-[#F3ECFF] text-[#4B0DA8]"
                     }`}
                   >
                     {step.metric}
@@ -130,8 +130,8 @@ export default function HowItWorksSection({ onOpenContact }: { onOpenContact: ()
                 </div>
 
                 <div>
-                  <h3 className="text-sm sm:text-base font-bold text-[#22070E]">{step.title}</h3>
-                  <p className="text-xs text-[#6B535A] leading-relaxed mt-1">{step.desc}</p>
+                  <h3 className="text-sm sm:text-base font-bold text-[#16072E]">{step.title}</h3>
+                  <p className="text-xs text-[#5B4B73] leading-relaxed mt-1">{step.desc}</p>
                 </div>
               </button>
             );

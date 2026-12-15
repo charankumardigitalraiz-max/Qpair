@@ -11,7 +11,7 @@ interface PolicyModalProps {
 const policyData: Record<PolicyType, { title: string; subtitle: string; icon: React.ReactNode; sections: { heading: string; body: string }[] }> = {
   privacy: {
     title: "Privacy Policy",
-    subtitle: "SoloHearts by Digitalraiz Creative Solutions — Last Updated: July 2026",
+    subtitle: "QPair by ACROPOLIX TECHNOLOGIES PRIVATE LIMITED — Last Updated: July 2026",
     icon: (
       <svg className="w-6 h-6 text-[#CF455C]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
@@ -20,11 +20,11 @@ const policyData: Record<PolicyType, { title: string; subtitle: string; icon: Re
     sections: [
       {
         heading: "1. Information We Collect",
-        body: "SoloHearts collects account registration details (such as email address, display name, and avatar), device telemetry required for optimal video streaming, and encrypted media tokens. We do not store unencrypted video or voice streams."
+        body: "QPair collects account registration details (such as email address, display name, and avatar), device telemetry required for optimal video streaming, and encrypted media tokens. We do not store unencrypted video or voice streams."
       },
       {
         heading: "2. Encrypted Data Transmission",
-        body: "All instant messages, media attachments, and voice recordings transmitted inside SoloHearts are encrypted using AES-256 vault protocols. Real-time audio and video sessions rely on DTLS-SRTP end-to-end encryption."
+        body: "All instant messages, media attachments, and voice recordings transmitted inside QPair are encrypted using AES-256 vault protocols. Real-time audio and video sessions rely on DTLS-SRTP end-to-end encryption."
       },
       {
         heading: "3. How Information Is Used",
@@ -32,13 +32,13 @@ const policyData: Record<PolicyType, { title: string; subtitle: string; icon: Re
       },
       {
         heading: "4. Third-Party Sharing & Data Protection",
-        body: "Digitalraiz Creative Solutions does not sell, rent, or trade your personal data to third parties. We strictly comply with GDPR, CCPA, and international data privacy regulations."
+        body: "QPair does not sell, rent, or trade your personal data to third parties. We strictly comply with GDPR, CCPA, and international data privacy regulations."
       }
     ]
   },
   terms: {
     title: "Terms & Conditions",
-    subtitle: "SoloHearts Platform Usage Rules — Effective: July 2026",
+    subtitle: "QPair Platform Usage Rules — Effective: July 2026",
     icon: (
       <svg className="w-6 h-6 text-[#CF455C]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
@@ -47,7 +47,7 @@ const policyData: Record<PolicyType, { title: string; subtitle: string; icon: Re
     sections: [
       {
         heading: "1. Acceptance of Terms",
-        body: "By downloading, accessing, or using the SoloHearts application developed by Digitalraiz Creative Solutions, you agree to be bound by these Terms & Conditions."
+        body: "By downloading, accessing, or using the QPair application developed by QPair, you agree to be bound by these Terms & Conditions."
       },
       {
         heading: "2. User Conduct & Guidelines",
@@ -55,17 +55,17 @@ const policyData: Record<PolicyType, { title: string; subtitle: string; icon: Re
       },
       {
         heading: "3. Intellectual Property Rights",
-        body: "All trademarks, app graphics, source code, and design aesthetics belonging to SoloHearts and Digitalraiz Creative Solutions are protected by copyright and intellectual property laws."
+        body: "All trademarks, app graphics, source code, and design aesthetics belonging to QPair and ACROPOLIX TECHNOLOGIES PRIVATE LIMITED are protected by copyright and intellectual property laws."
       },
       {
         heading: "4. Service Availability & Modifications",
-        body: "Digitalraiz Creative Solutions reserves the right to enhance, modify, or temporarily pause features for maintenance to ensure 99.9% uptime and security."
+        body: "QPair reserves the right to enhance, modify, or temporarily pause features for maintenance to ensure 99.9% uptime and security."
       }
     ]
   },
   "child-safety": {
     title: "Child Safety Policy",
-    subtitle: "SoloHearts Zero-Tolerance Protection Framework — Effective: July 2026",
+    subtitle: "QPair Zero-Tolerance Protection Framework — Effective: July 2026",
     icon: (
       <svg className="w-6 h-6 text-[#CF455C]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
@@ -74,7 +74,7 @@ const policyData: Record<PolicyType, { title: string; subtitle: string; icon: Re
     sections: [
       {
         heading: "1. Zero Tolerance Policy (CSAM / CSAR)",
-        body: "SoloHearts maintains a strict zero-tolerance policy regarding Child Sexual Abuse Material (CSAM) or Child Sexual Exploitation and Abuse (CSAE). Any attempt to share, request, or distribute explicit content involving minors will result in immediate permanent ban and law enforcement escalation."
+        body: "QPair maintains a strict zero-tolerance policy regarding Child Sexual Abuse Material (CSAM) or Child Sexual Exploitation and Abuse (CSAE). Any attempt to share, request, or distribute explicit content involving minors will result in immediate permanent ban and law enforcement escalation."
       },
       {
         heading: "2. Automated & AI Content Moderation",
@@ -82,17 +82,17 @@ const policyData: Record<PolicyType, { title: string; subtitle: string; icon: Re
       },
       {
         heading: "3. Mandatory Reporting to Authorities",
-        body: "Digitalraiz Creative Solutions cooperates fully with NCMEC (National Center for Missing & Exploited Children) and international law enforcement agencies by immediately reporting violations."
+        body: "QPair cooperates fully with NCMEC (National Center for Missing & Exploited Children) and international law enforcement agencies by immediately reporting violations."
       },
       {
         heading: "4. Age Restrictions & Parental Controls",
-        body: "SoloHearts is intended exclusively for users aged 18 and older (or legal age in local jurisdictions). We enforce strict verification to prevent underage account creation."
+        body: "QPair is intended exclusively for users aged 18 and older (or legal age in local jurisdictions). We enforce strict verification to prevent underage account creation."
       }
     ]
   },
   refund: {
     title: "Refund Policy",
-    subtitle: "SoloHearts In-App Purchases & Subscriptions — Effective: July 2026",
+    subtitle: "QPair In-App Purchases & Subscriptions — Effective: July 2026",
     icon: (
       <svg className="w-6 h-6 text-[#CF455C]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 10h18M7 15h1m4 0h1m-7 4h12a2 2 0 002-2V8a2 2 0 00-2-2H6a2 2 0 00-2 2v8a2 2 0 002 2z" />
@@ -101,15 +101,15 @@ const policyData: Record<PolicyType, { title: string; subtitle: string; icon: Re
     sections: [
       {
         heading: "1. Subscription & Virtual Coin Purchases",
-        body: "All purchases of SoloHearts premium subscriptions, live streaming coins, or AR filter packs processed through Google Play Store or Apple App Store are governed by their respective billing policies."
+        body: "All purchases of QPair premium subscriptions, live streaming coins, or AR filter packs processed through Google Play Store or Apple App Store are governed by their respective billing policies."
       },
       {
         heading: "2. Refund Eligibility Criteria",
-        body: "Refunds may be issued within 14 days of transaction if digital services were not delivered due to confirmed technical errors on Digitalraiz servers."
+        body: "Refunds may be issued within 14 days of transaction if digital services were not delivered due to confirmed technical errors on QPair servers."
       },
       {
         heading: "3. How to Request a Refund",
-        body: "To request a billing review, email our support team at info@digitalraiz.com with your transaction ID, registered email, and a brief description of the issue."
+        body: "To request a billing review, email our support team at vamsi0qpair@gmail.com with your transaction ID, registered email, and a brief description of the issue."
       },
       {
         heading: "4. Processing Timeframe",
@@ -119,7 +119,7 @@ const policyData: Record<PolicyType, { title: string; subtitle: string; icon: Re
   },
   "community-guidence": {
     title: "Community Guidelines",
-    subtitle: "SoloHearts Community Engagement Standards — Effective: July 2026",
+    subtitle: "QPair Community Engagement Standards — Effective: July 2026",
     icon: (
       <svg className="w-6 h-6 text-[#CF455C]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197" />
@@ -138,7 +138,7 @@ const policyData: Record<PolicyType, { title: string; subtitle: string; icon: Re
   },
   payment: {
     title: "Payment Policy",
-    subtitle: "SoloHearts Billing & Transaction Terms — Effective: July 2026",
+    subtitle: "QPair Billing & Transaction Terms — Effective: July 2026",
     icon: (
       <svg className="w-6 h-6 text-[#CF455C]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 10h18M7 15h1m4 0h1m-7 4h12a2 2 0 002-2V8a2 2 0 00-2-2H6a2 2 0 00-2 2v8a2 2 0 002 2z" />
@@ -200,7 +200,7 @@ export default function PolicyModal({ isOpen, policyType, onClose }: PolicyModal
           ))}
 
           <div className="pt-4 border-t border-slate-100 text-xs text-slate-400 font-medium">
-            For further inquiries regarding our policies, please contact <strong className="text-slate-800">Digitalraiz Support</strong> at <a href="mailto:info@digitalraiz.com" className="text-[#CF455C] font-bold hover:underline">info@digitalraiz.com</a>.
+            For further inquiries regarding our policies, please contact <strong className="text-slate-800">QPair Support</strong> at <a href="mailto:vamsi0qpair@gmail.com" className="text-[#CF455C] font-bold hover:underline">vamsi0qpair@gmail.com</a>.
           </div>
         </div>
 

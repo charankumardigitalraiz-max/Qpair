@@ -1,11 +1,11 @@
-Ôªøimport React from "react";
+import React from "react";
 import PolicyLayout from "../components/PolicyLayout";
 
 export default function PrivacyPage() {
   return (
     <PolicyLayout
       title="Privacy & Cookie Policy"
-      subtitle={`At Digitalraiz Creative Solutions, we prioritize protecting your personal data. This document outlines how we collect, process, and safeguard your details.
+      subtitle={`At QPair, we prioritize protecting your personal data. This document outlines how we collect, process, and safeguard your details.
 
 Last updated: July 28, 2026`}
       icon={
@@ -19,13 +19,13 @@ Last updated: July 28, 2026`}
           body: (
             <div className="space-y-4">
               <p>
-                At Digitalraiz Creative Solutions ("SoloHearts"), we make your privacy our top priority. This Privacy Policy details the ways we collect, utilize, and distribute your information when you access the SoloHearts mobile app (the ‚ÄúApp‚Äù¬ù) and associated website (the ‚ÄúWebsite‚Äù¬ù), which are collectively referred to as the ‚ÄúPlatform.‚Äù¬ù
+                At ACROPOLIX TECHNOLOGIES PRIVATE LIMITED ("QPair"), we make your privacy our top priority. This Privacy Policy details the ways we collect, utilize, and distribute your information when you access the QPair mobile app (the ìAppîù) and associated website (the ìWebsiteîù), which are collectively referred to as the ìPlatform.îù
               </p>
               <p>
-                <strong>Who We Are:</strong> Terms like "we," "us," or "our" represent Digitalraiz Creative Solutions and the operations of the Platform. "You" or "user" refers to any person accessing our Platform.
+                <strong>Who We Are:</strong> Terms like "we," "us," or "our" represent QPair and the operations of the Platform. "You" or "user" refers to any person accessing our Platform.
               </p>
               <p>
-                <strong>Consent Agreement:</strong> By visiting or using the Platform, you acknowledge that you accept the terms of this Privacy Policy and agree to our processing of your personal information (‚ÄúPersonal Information‚Äù¬ù). If you do not consent to these practices, please refrain from using the Platform.
+                <strong>Consent Agreement:</strong> By visiting or using the Platform, you acknowledge that you accept the terms of this Privacy Policy and agree to our processing of your personal information (ìPersonal Informationîù). If you do not consent to these practices, please refrain from using the Platform.
               </p>
               <p>
                 <strong>Information Handling:</strong> We process and share user information strictly in accordance with this Privacy Policy. Your data will not be disclosed to other entities unless explicitly permitted under these terms.
@@ -168,10 +168,10 @@ Last updated: July 28, 2026`}
                 <strong>Modifying Personal Details:</strong> Users can update, edit, or remove their profile details inside the account settings interface once. You may also unsubscribe from marketing emails by using the link in the message. Core system notifications will continue to be sent unless your account is deleted.
               </p>
               <p>
-                <strong>Accessing Records & Corrections:</strong> To request a copy of the personal or sensitive data you have shared with us, please contact our team at <a href="mailto:care@solohearts.app" className="text-[#CF455C] font-semibold hover:underline">care@solohearts.app</a>. If you spot any mistakes or outdated data, let us know, and we will correct it.
+                <strong>Accessing Records & Corrections:</strong> To request a copy of the personal or sensitive data you have shared with us, please contact our team at <a href="mailto:vamsi0qpair@gmail.com" className="text-[#CF455C] font-semibold hover:underline">vamsi0qpair@gmail.com</a>. If you spot any mistakes or outdated data, let us know, and we will correct it.
               </p>
               <p>
-                <strong>Withdrawing Consent:</strong> You have the option to decline sharing requested information or withdraw consent for data processing at any time by contacting us at <a href="mailto:care@solohearts.app" className="text-[#CF455C] font-semibold hover:underline">care@solohearts.app</a>. Please allow 30 business days for us to process your request. Withdrawing consent may restrict access to specific features or services.
+                <strong>Withdrawing Consent:</strong> You have the option to decline sharing requested information or withdraw consent for data processing at any time by contacting us at <a href="mailto:vamsi0qpair@gmail.com" className="text-[#CF455C] font-semibold hover:underline">vamsi0qpair@gmail.com</a>. Please allow 30 business days for us to process your request. Withdrawing consent may restrict access to specific features or services.
               </p>
             </div>
           )

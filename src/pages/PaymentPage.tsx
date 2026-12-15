@@ -1,11 +1,11 @@
-Ôªøimport React from "react";
+import React from "react";
 import PolicyLayout from "../components/PolicyLayout";
 
 export default function PaymentPage() {
   return (
     <PolicyLayout
       title="Payment Policy"
-      subtitle={`Billing processes, virtual currencies, and transaction rules governing the SoloHearts Platform.
+      subtitle={`Billing processes, virtual currencies, and transaction rules governing the QPair Platform.
 
 Last updated: July 28 2026`}
       icon={
@@ -19,13 +19,13 @@ Last updated: July 28 2026`}
           body: (
             <div className="space-y-4">
               <p>
-                This document outlines the transaction guidelines and payment structures applicable to the SoloHearts mobile application (referred to as the ‚ÄúPlatform‚Äù¬ù), owned and operated by Digitalraiz Creative Solutions. Our registered offices are located at Bengaluru, Karnataka India, 560102. In this policy, terms such as "we," "us," and "ours" denote Digitalraiz Creative Solutions, while "you" and "your" represent the end user. SoloHearts offers communication features including text messaging, interactive games, and voice/video call rooms.
+                This document outlines the transaction guidelines and payment structures applicable to the QPair mobile application (referred to as the ìPlatformîù), owned and operated by QPair. Our registered offices are located at Bengaluru, Karnataka India, 560102. In this policy, terms such as "we," "us," and "ours" denote QPair, while "you" and "your" represent the end user. QPair offers communication features including text messaging, interactive games, and voice/video call rooms.
               </p>
               <p>
                 By accessing and making purchases on our Platform, you consent to be bound by this Policy. We reserve the right to revise or modify these terms at any time.
               </p>
               <p>
-                While core communication features are provided free of charge, certain premium functions require the purchase of in-app coins (‚ÄúCoins‚Äù¬ù). Any updates or changes to this policy will be communicated to users with reasonable notice.
+                While core communication features are provided free of charge, certain premium functions require the purchase of in-app coins (ìCoinsîù). Any updates or changes to this policy will be communicated to users with reasonable notice.
               </p>
             </div>
           )
@@ -35,7 +35,7 @@ Last updated: July 28 2026`}
           body: (
             <div className="space-y-4">
               <p>
-                <strong>What virtual currencies are used on SoloHearts?</strong>
+                <strong>What virtual currencies are used on QPair?</strong>
               </p>
               <p>
                 The Platform operates using two distinct types of virtual items:
@@ -64,9 +64,9 @@ Last updated: July 28 2026`}
               <ul className="list-disc pl-6 space-y-2">
                 <li>Coins allow users to make call requests to hosts, send in-app virtual gifts, or license profile customization items (such as avatar borders, stickers, call themes, and banners).</li>
                 <li>Coins do not have cash value, are not legal tender, and cannot be refunded, exchanged, or traded on external websites.</li>
-                <li>Coins are strictly restricted to use within the official SoloHearts app and services.</li>
+                <li>Coins are strictly restricted to use within the official QPair app and services.</li>
                 <li>Coins cannot be merged with other promotional codes, offers, or discounts unless explicitly approved by us.</li>
-                <li>Coins do not represent personal property and cannot be transferred, sold, or inherited by others, even in the event of a user's death. SoloHearts is the sole authorized seller of Coins.</li>
+                <li>Coins do not represent personal property and cannot be transferred, sold, or inherited by others, even in the event of a user's death. QPair is the sole authorized seller of Coins.</li>
                 <li>We reserve the right to modify, adjust, or remove Coin balances if we detect a violation of this Policy, our general terms, or applicable local regulations.</li>
                 <li>Coins carry an expiration term of six (6) months (182 days) from the purchase date. Unused expired units are permanently forfeited.</li>
                 <li>All virtual Coins are permanently deleted if you close or delete your account.</li>
@@ -115,7 +115,7 @@ Last updated: July 28 2026`}
                 If you encounter billing discrepancies, failed transactions, or payment issues, please contact our support desk:
               </p>
               <p className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-sm font-semibold text-slate-800">
-                Email Support: <a href="mailto:info@digitalraiz.com" className="text-[#CF455C] hover:underline">info@digitalraiz.com</a>
+                Email Support: <a href="mailto:vamsi0qpair@gmail.com" className="text-[#CF455C] hover:underline">vamsi0qpair@gmail.com</a>
               </p>
             </div>
           )

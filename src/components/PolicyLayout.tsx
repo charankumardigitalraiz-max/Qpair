@@ -26,22 +26,22 @@ export default function PolicyLayout({ title, subtitle, icon, sections }: Policy
   };
 
   return (
-    <div className="min-h-screen bg-[#fafafc] text-[#220A0E] flex flex-col font-sans selection:bg-[#CF455C] selection:text-white">
+    <div className="min-h-screen bg-[#FAF7FF] text-[#16072E] flex flex-col font-sans selection:bg-[#FF007A] selection:text-white">
       <Navbar onOpenContact={handleOpenContact} />
 
       <main className="flex-1 pt-28 pb-16">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
 
           {/* Header Banner Card */}
-          <div className="bg-white rounded-3xl p-8 sm:p-10 border border-slate-200/80 shadow-sm mb-8 relative overflow-hidden">
-            <div className="absolute top-0 right-0 w-64 h-64 bg-[#CF455C]/5 rounded-full blur-3xl pointer-events-none" />
+          <div className="bg-white rounded-3xl p-8 sm:p-10 border border-[#6D00FF]/12 shadow-sm mb-8 relative overflow-hidden">
+            <div className="absolute top-0 right-0 w-64 h-64 bg-[#FF007A]/8 rounded-full blur-3xl pointer-events-none" />
             <div className="flex items-center gap-4 mb-4">
-              <div className="p-3.5 bg-[#CF455C]/10 rounded-2xl">
+              <div className="p-3.5 bg-[#6D00FF]/10 rounded-2xl">
                 {icon}
               </div>
               <div>
-                <h1 className="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">{title}</h1>
-                <p className="text-sm font-normal text-[#CF455C] mt-1.5 leading-relaxed whitespace-pre-line">
+                <h1 className="text-2xl sm:text-3xl font-bold text-[#16072E] tracking-tight">{title}</h1>
+                <p className="text-sm font-normal text-[#6D00FF] mt-1.5 leading-relaxed whitespace-pre-line">
                   {subtitle}
                 </p>
               </div>
@@ -62,8 +62,8 @@ export default function PolicyLayout({ title, subtitle, icon, sections }: Policy
             <div className="pt-6 border-t border-slate-200 text-sm text-slate-500 flex flex-col sm:flex-row items-center justify-between gap-4">
               <span>Have questions about this policy?</span>
               <a
-                href="mailto:info@digitalraiz.com"
-                className="btn-brand px-6 py-2.5 rounded-xl text-xs font-bold text-white shadow-md shadow-[#CF455C]/20 hover:scale-105 transition-all"
+                href="mailto:vamsi0qpair@gmail.com"
+                className="btn-brand px-6 py-2.5 rounded-xl text-xs font-bold text-white shadow-md shadow-[#6D00FF]/20 hover:scale-105 transition-all"
               >
                 Contact Support Team
               </a>

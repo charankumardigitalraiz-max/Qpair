@@ -53,8 +53,6 @@ export default function TestimonialsSection() {
     return () => clearInterval(timer);
   }, [isAutoPlaying]);
 
-  const current = TESTIMONIALS[activeIndex];
-
   const handleSelect = (idx: number) => {
     setIsAutoPlaying(false);
     setActiveIndex(idx);
@@ -74,75 +72,73 @@ export default function TestimonialsSection() {
     <section
       ref={sectionRef}
       id="stories"
-      className="relative py-14 sm:py-10 bg-[#F7F3EE] text-[#22070E] overflow-hidden border-t border-[#9B203B]/10"
+      className="relative py-14 sm:py-20 bg-[#FAF7FF] text-[#16072E] overflow-hidden border-t border-[#6D00FF]/10"
     >
-      {/* Delicate Orbital Curve & Glowing Rose Dot */}
+      {/* Delicate Orbital Curve & Glowing Magenta Dot */}
       <svg
         className="hidden lg:block absolute inset-0 w-full h-full pointer-events-none z-0"
         viewBox="0 0 1440 680"
         fill="none"
         preserveAspectRatio="xMidYMid slice"
       >
-        <circle cx="540" cy="280" r="290" stroke="#9B203B" strokeOpacity="0.14" strokeWidth="1" />
-        <circle cx="395" cy="145" r="5" fill="#CF455C" fillOpacity="0.55" />
+        <circle cx="540" cy="280" r="290" stroke="#6D00FF" strokeOpacity="0.14" strokeWidth="1" />
+        <circle cx="395" cy="145" r="5" fill="#FF007A" fillOpacity="0.55" />
       </svg>
 
-      {/* Soft Glow Dot */}
       <div
         className="hidden lg:block absolute top-[18%] left-[26%] w-16 h-16 rounded-full blur-xl pointer-events-none"
-        style={{ background: "radial-gradient(circle, rgba(207, 69, 92, 0.35), transparent 70%)" }}
+        style={{ background: "radial-gradient(circle, rgba(255, 0, 122, 0.35), transparent 70%)" }}
       />
 
       <div className="max-w-[1320px] mx-auto px-4 sm:px-8 relative z-10 space-y-10">
         {/* Top Micro Tag */}
-        <div className="hidden sm:flex items-center justify-end gap-3 text-[9px] font-semibold uppercase tracking-[0.24em] text-[#7D5862]">
+        <div className="hidden sm:flex items-center justify-end gap-3 text-[9px] font-semibold uppercase tracking-[0.24em] text-[#5B4B73]">
           <span>DISTANCE FEELS DIFFERENT HERE</span>
-          <span className="w-10 h-[1px] bg-[#9B203B]/35" />
+          <span className="w-10 h-[1px] bg-[#6D00FF]/35" />
         </div>
 
-        {/* Main 2-Column Split: Left Editorial Headline | Right Slanted Burgundy Card */}
+        {/* Main 2-Column Split: Left Editorial Headline | Right Sliding Violet Quote Cards */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-6 items-center">
           {/* Left Column */}
           <div
             className={`lg:col-span-4 space-y-6 transition-all duration-700 ease-out ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
               }`}
           >
-            <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#7D5862]">
+            <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#6D00FF]">
               REAL CONNECTIONS &nbsp;/&nbsp; VOICES OF QPAIR
             </p>
 
-            <h2 className="text-4xl sm:text-5xl lg:text-[50px] font-bold tracking-[-0.03em] text-[#22070E] leading-[1.05]">
+            <h2 className="text-4xl sm:text-5xl lg:text-[50px] font-bold tracking-[-0.03em] text-[#16072E] leading-[1.05]">
               Loved by
               <br />
               People Who
               <br />
-              <span className="font-serif italic font-semibold text-[#9B223C] tracking-[-0.01em]">
+              <span className="font-serif italic font-semibold text-gradient-brand tracking-[-0.01em]">
                 Stay Close
               </span>
             </h2>
 
             <div>
-              <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/80 border border-[#9B203B]/20 text-xs font-semibold text-[#3B0B1A] shadow-2xs">
-                <span className="text-[#9B223C]">★</span>
+              <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/85 border border-[#6D00FF]/20 text-xs font-semibold text-[#16072E] shadow-2xs">
+                <span className="text-[#FF007A]">★</span>
                 <span>4.9 Rated by Real Pairs</span>
               </span>
             </div>
 
-            <div className="pt-2 text-[9px] font-semibold uppercase tracking-[0.2em] text-[#7D5862] leading-relaxed space-y-0.5">
+            <div className="pt-2 text-[9px] font-semibold uppercase tracking-[0.2em] text-[#5B4B73] leading-relaxed space-y-0.5">
               <p>SAME PEOPLE.</p>
               <p>BRIGHTER TOMORROWS.</p>
               <p>CLOSER ALWAYS.</p>
             </div>
           </div>
 
-          {/* Right Column: Horizontal Sliding Deep Wine-Burgundy Quote Cards */}
+          {/* Right Column: Horizontal Sliding Deep Violet-Indigo Quote Cards */}
           <div
             className={`lg:col-span-8 transition-all duration-700 ease-out ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
               }`}
             style={{ transitionDelay: isVisible ? "120ms" : "0ms" }}
           >
-            <div className="relative rounded-[28px] lg:rounded-l-[40px] lg:rounded-r-[28px] overflow-hidden shadow-[0_28px_60px_-16px_rgba(59,11,26,0.45)]">
-              {/* Sliding Track */}
+            <div className="relative rounded-[28px] lg:rounded-l-[40px] lg:rounded-r-[28px] overflow-hidden shadow-[0_28px_60px_-16px_rgba(22,7,46,0.45)]">
               <div
                 className="flex transition-transform duration-600 ease-[cubic-bezier(0.22,1,0.36,1)]"
                 style={{ transform: `translateX(-${activeIndex * 100}%)` }}
@@ -150,25 +146,23 @@ export default function TestimonialsSection() {
                 {TESTIMONIALS.map((item) => (
                   <div
                     key={item.id}
-                    className="w-full shrink-0 relative bg-gradient-to-br from-[#3A0716] via-[#530D22] to-[#7A1632] text-white p-7 sm:p-10 lg:pl-16 lg:pr-12 lg:py-11 overflow-hidden"
+                    className="w-full shrink-0 relative bg-gradient-to-br from-[#16072E] via-[#280954] to-[#4B0DA8] text-white p-7 sm:p-10 lg:pl-16 lg:pr-12 lg:py-11 overflow-hidden"
                   >
-                    {/* Translucent Glass Wave Accents at Bottom Right */}
                     <div className="absolute -bottom-16 -right-12 w-64 h-64 rounded-full bg-white/[0.06] border border-white/15 pointer-events-none" />
                     <div className="absolute -bottom-24 right-10 w-56 h-56 rounded-full bg-white/[0.04] border border-white/10 pointer-events-none" />
 
-                    {/* Subtle Top-Left Ambient Glow */}
                     <div
                       className="absolute -top-20 -left-16 w-64 h-64 rounded-full blur-3xl pointer-events-none"
                       style={{
                         background:
-                          "radial-gradient(circle, rgba(207,69,92,0.3), transparent 70%)",
+                          "radial-gradient(circle, rgba(255,0,122,0.28), transparent 70%)",
                       }}
                     />
 
                     {/* Top Row inside Card */}
                     <div className="relative z-10 flex flex-wrap items-start justify-between gap-4 mb-6">
                       <div className="flex flex-wrap items-center gap-3.5">
-                        <div className="flex items-center gap-1 text-white text-sm">
+                        <div className="flex items-center gap-1 text-[#FF85C0] text-sm">
                           <span>★</span>
                           <span>★</span>
                           <span>★</span>
@@ -222,7 +216,7 @@ export default function TestimonialsSection() {
                     {/* Bottom Author Row */}
                     <div className="relative z-10 mt-8 pt-4 flex items-center justify-between gap-4">
                       <div className="flex items-center gap-3.5">
-                        <div className="w-11 h-11 rounded-full bg-[#F7F3EE] text-[#3B0B1A] flex items-center justify-center font-sans text-xs font-bold shadow-md shrink-0">
+                        <div className="w-11 h-11 rounded-full bg-[#FAF7FF] text-[#16072E] flex items-center justify-center font-sans text-xs font-bold shadow-md shrink-0">
                           {item.initials}
                         </div>
                         <div>
@@ -233,7 +227,6 @@ export default function TestimonialsSection() {
                         </div>
                       </div>
 
-                      {/* Mobile Prev/Next */}
                       <div className="flex sm:hidden items-center gap-2">
                         <button
                           type="button"
@@ -265,7 +258,7 @@ export default function TestimonialsSection() {
         </div>
 
         {/* Bottom 4-Column Selector Capsule */}
-        {/* <div className="rounded-2xl bg-white/75 backdrop-blur-md border border-[#9B203B]/15 p-1.5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-1.5 shadow-xs">
+        {/* <div className="rounded-2xl bg-white/80 backdrop-blur-md border border-[#6D00FF]/15 p-1.5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-1.5 shadow-xs">
           {TESTIMONIALS.map((item, idx) => {
             const isActive = activeIndex === idx;
             return (
@@ -275,8 +268,8 @@ export default function TestimonialsSection() {
                 onClick={() => handleSelect(idx)}
                 className={`px-4 py-3 rounded-xl text-left transition-all duration-300 flex items-center justify-between gap-3 cursor-pointer ${
                   isActive
-                    ? "bg-gradient-to-r from-[#4E0B1D] via-[#7A1632] to-[#9B223C] text-white shadow-md"
-                    : "bg-transparent text-[#3B0B1A] hover:bg-[#F5ECE7]/70"
+                    ? "bg-gradient-to-r from-[#FF007A] to-[#6D00FF] text-white shadow-md"
+                    : "bg-transparent text-[#16072E] hover:bg-[#F3ECFF]/70"
                 }`}
               >
                 <div className="flex items-center gap-3 min-w-0">
@@ -284,20 +277,20 @@ export default function TestimonialsSection() {
                     className={`w-2.5 h-2.5 rounded-full shrink-0 transition-all ${
                       isActive
                         ? "bg-white shadow-[0_0_8px_rgba(255,255,255,0.9)]"
-                        : "border border-[#7D5862]/60"
+                        : "border border-[#5B4B73]/60"
                     }`}
                   />
                   <div className="min-w-0">
                     <p
                       className={`text-xs font-bold truncate ${
-                        isActive ? "text-white" : "text-[#22070E]"
+                        isActive ? "text-white" : "text-[#16072E]"
                       }`}
                     >
                       {item.name}
                     </p>
                     <p
                       className={`text-[10px] truncate mt-0.5 ${
-                        isActive ? "text-white/75" : "text-[#7D5862]"
+                        isActive ? "text-white/80" : "text-[#5B4B73]"
                       }`}
                     >
                       {item.feature}
@@ -305,7 +298,7 @@ export default function TestimonialsSection() {
                   </div>
                 </div>
 
-                {isActive && <span className="text-white/85 text-sm shrink-0">&rsaquo;</span>}
+                {isActive && <span className="text-white/90 text-sm shrink-0">&rsaquo;</span>}
               </button>
             );
           })}

@@ -1,11 +1,11 @@
-ï»¿import React from "react";
+import React from "react";
 import PolicyLayout from "../components/PolicyLayout";
 
 export default function ChildSafetyPage() {
   return (
     <PolicyLayout
       title="Child Safety Policy"
-      subtitle="Safety is our top priority. We maintain a zero-tolerance policy against child exploitation and take swift action to protect minors. â€” Effective Date: June 26, 2026"
+      subtitle="Safety is our top priority. We maintain a zero-tolerance policy against child exploitation and take swift action to protect minors. — Effective Date: June 26, 2026"
       icon={
         <svg className="w-8 h-8 text-[#CF455C]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
@@ -14,11 +14,11 @@ export default function ChildSafetyPage() {
       sections={[
         {
           heading: "01. Zero Tolerance for Child Exploitation",
-          body: "SoloHearts has a strict zero-tolerance policy toward the sexual abuse, exploitation, and grooming of children. We do not allow child sexual abuse material (CSAM) or any content that sexualizes minors."
+          body: "QPair has a strict zero-tolerance policy toward the sexual abuse, exploitation, and grooming of children. We do not allow child sexual abuse material (CSAM) or any content that sexualizes minors."
         },
         {
           heading: "02. Age Verification and Enforcement",
-          body: "â€¢ Our app is strictly restricted to users aged 18 and older.\nâ€¢ We employ automated and manual checks to identify underage users.\nâ€¢ If we become aware that a user is under 18, we will immediately and permanently delete their account and all associated data."
+          body: "• Our app is strictly restricted to users aged 18 and older.\n• We employ automated and manual checks to identify underage users.\n• If we become aware that a user is under 18, we will immediately and permanently delete their account and all associated data."
         },
         {
           heading: "03. Reporting to Authorities",
@@ -26,7 +26,7 @@ export default function ChildSafetyPage() {
         },
         {
           heading: "04. Parental Controls",
-          body: "Because SoloHearts is an adult-only platform, parents are encouraged to use device-level restrictions (such as Google Play Family Link) to prevent minors from downloading and accessing the application."
+          body: "Because QPair is an adult-only platform, parents are encouraged to use device-level restrictions (such as Google Play Family Link) to prevent minors from downloading and accessing the application."
         }
       ]}
     />

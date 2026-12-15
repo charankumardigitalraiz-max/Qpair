@@ -1,11 +1,11 @@
-ï»¿import React from "react";
+import React from "react";
 import PolicyLayout from "../components/PolicyLayout";
 
 export default function RefundPage() {
   return (
     <PolicyLayout
       title="Refund & Payment Policy"
-      subtitle="Please read our refund and payment policy carefully before purchasing virtual items or earning payouts on the SoloHearts platform. â€” Effective Date: June 26, 2026"
+      subtitle="Please read our refund and payment policy carefully before purchasing virtual items or earning payouts on the QPair platform. — Effective Date: June 26, 2026"
       icon={
         <svg className="w-8 h-8 text-[#CF455C]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 10h18M7 15h1m4 0h1m-7 4h12a2 2 0 002-2V8a2 2 0 00-2-2H6a2 2 0 00-2 2v8a2 2 0 002 2z" />
@@ -14,11 +14,11 @@ export default function RefundPage() {
       sections={[
         {
           heading: "01. Purchases of Virtual Currency (Coins)",
-          body: "All purchases of Coins are final and non-refundable. When you purchase Coins using Google Play Billing, you receive a limited, revocable, non-transferable license to use them within SoloHearts. All transactions are subject to Google Play's terms of service."
+          body: "All purchases of Coins are final and non-refundable. When you purchase Coins using Google Play Billing, you receive a limited, revocable, non-transferable license to use them within QPair. All transactions are subject to Google Play's terms of service."
         },
         {
           heading: "02. Exceptions",
-          body: "Refunds will only be considered under the following circumstances:\nâ€¢ The transaction was unauthorized or fraudulent.\nâ€¢ The digital item was not delivered due to a technical error on our end.\nâ€¢ Where required by applicable law or Google Play's refund policies."
+          body: "Refunds will only be considered under the following circumstances:\n• The transaction was unauthorized or fraudulent.\n• The digital item was not delivered due to a technical error on our end.\n• Where required by applicable law or Google Play's refund policies."
         },
         {
           heading: "03. Account Termination",

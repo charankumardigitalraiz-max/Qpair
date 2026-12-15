@@ -2,10 +2,10 @@
 @import "tailwindcss";
 
 :root {
-  --background: #F7F3EE;
-  --foreground: #3B0B1A;
-  --brand-deep: #9B223C;
-  --brand-electric: #741328;
+  --background: #FAF7FF;
+  --foreground: #16072E;
+  --brand-deep: #6D00FF;
+  --brand-electric: #FF007A;
 }
 
 @theme inline {
@@ -23,8 +23,8 @@ html {
 }
 
 body {
-  background: #F7F3EE;
-  color: #3B0B1A;
+  background: #FAF7FF;
+  color: #16072E;
   font-family: 'Plus Jakarta Sans', 'Rethink Sans', system-ui, -apple-system, sans-serif;
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
@@ -57,6 +57,19 @@ body {
   animation: pulseGlow 6s ease-in-out infinite;
 }
 
+@media (max-width: 767px) {
+  .animate-ambient-one,
+  .animate-ambient-two,
+  .animate-pulse-glow,
+  .animate-glass-sheen {
+    animation: none !important;
+  }
+
+  .bg-glow-orb {
+    filter: blur(40px) !important;
+  }
+}
+
 /* Wowed App Card Style */
 .app-card {
   background: #ffffff;
@@ -74,41 +87,41 @@ body {
 
 /* Vibrant Gradient Text */
 .text-gradient-brand {
-  background: linear-gradient(135deg, #CF455C 0%, #E55B72 40%, #CF455C 100%);
+  background: linear-gradient(135deg, #FF007A 0%, #A800D6 50%, #6D00FF 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 /* Refined App Buttons */
 .btn-brand {
-  background: linear-gradient(135deg, #CF455C 0%, #CF455C 100%);
+  background: linear-gradient(135deg, #FF007A 0%, #6D00FF 100%);
   color: #ffffff;
   font-weight: 700;
   transition: all 0.25s ease;
-  box-shadow: 0 4px 18px rgba(207, 69, 92, 0.28);
+  box-shadow: 0 4px 18px rgba(109, 0, 255, 0.28);
 }
 
 .btn-brand:hover {
   transform: translateY(-2px);
-  box-shadow: 0 8px 25px rgba(207, 69, 92, 0.42);
+  box-shadow: 0 8px 25px rgba(255, 0, 122, 0.42);
   filter: brightness(1.06);
 }
 
 .btn-secondary {
   background: #ffffff;
-  color: #CF455C;
-  border: 1.5px solid rgba(207, 69, 92, 0.3);
+  color: #6D00FF;
+  border: 1.5px solid rgba(109, 0, 255, 0.3);
   font-weight: 700;
   transition: all 0.25s ease;
-  box-shadow: 0 2px 8px rgba(207, 69, 92, 0.06);
+  box-shadow: 0 2px 8px rgba(109, 0, 255, 0.06);
 }
 
 .btn-secondary:hover {
-  border-color: #CF455C;
-  color: #CF455C;
+  border-color: #FF007A;
+  color: #FF007A;
   background: #ffffff;
   transform: translateY(-2px);
-  box-shadow: 0 6px 18px rgba(207, 69, 92, 0.15);
+  box-shadow: 0 6px 18px rgba(255, 0, 122, 0.15);
 }
 
 /* Float Animation */
@@ -231,6 +244,6 @@ body {
 }
 
 .bg-editorial-dots {
-  background-image: radial-gradient(rgba(155, 32, 59, 0.075) 1px, transparent 1px);
+  background-image: radial-gradient(rgba(109, 0, 255, 0.075) 1px, transparent 1px);
   background-size: 28px 28px;
 }

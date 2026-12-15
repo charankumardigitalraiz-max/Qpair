@@ -1,4 +1,4 @@
-ï»¿"use client";
+"use client";
 
 import React from "react";
 import PolicyLayout from "../components/PolicyLayout";
@@ -7,7 +7,7 @@ export default function CommunityGuidencePage() {
   return (
     <PolicyLayout
       title="Community Standards & Safety Guidelines"
-      subtitle={`Our guidelines establish the standards for respectful and responsible interaction on the SoloHearts Platform. 
+      subtitle={`Our guidelines establish the standards for respectful and responsible interaction on the QPair Platform. 
 
 Last updated: July 28, 2026`}
       icon={
@@ -29,7 +29,7 @@ Last updated: July 28, 2026`}
           body: (
             <>
               <p className="mb-4">
-                To maintain a secure space on SoloHearts, we deploy real-time automated detection systems alongside AI tools to identify and flag harmful content. Our dedicated moderation team is active 24/7 to assess user reports and flagged activity, ensuring a rapid response to any safety concerns.
+                To maintain a secure space on QPair, we deploy real-time automated detection systems alongside AI tools to identify and flag harmful content. Our dedicated moderation team is active 24/7 to assess user reports and flagged activity, ensuring a rapid response to any safety concerns.
               </p>
               <p className="mb-4">
                 While we believe in providing users with opportunities to correct their behavior, severe violations warrant immediate and permanent action. Critical offenses, including illegal activities, exploitation, or direct threats of violence, will result in immediate permanent account suspension. Furthermore, accounts demonstrating repeated violations of these guidelines despite corrective actions will face permanent restrictions.
@@ -60,7 +60,7 @@ Last updated: July 28, 2026`}
           )
         },
         {
-          heading: "04. SoloHearts IP & Proprietary Assets",
+          heading: "04. QPair IP & Proprietary Assets",
           body: (
             <>
               <p className="mb-4">
@@ -97,10 +97,10 @@ Last updated: July 28, 2026`}
               <p className="mb-4">
                 To report a violation, please contact our Grievance Officer at{" "}
                 <a
-                  href="mailto:info@digitalraiz.com"
+                  href="mailto:vamsi0qpair@gmail.com"
                   className="text-[#CF455C] font-medium"
                 >
-                  info@digitalraiz.com
+                  vamsi0qpair@gmail.com
                 </a>
                 . We investigate all reports thoroughly and take action within statutory timelines. Abuse of our reporting systems to harass others will lead to immediate account suspension.
               </p>
@@ -156,7 +156,7 @@ Last updated: July 28, 2026`}
           body: (
             <>
               <p className="mb-4">
-                SoloHearts maintains strict policies against sexual content to ensure user safety and platform integrity. All forms of sexual content are prohibited. The following content is prohibited on the Platform:
+                QPair maintains strict policies against sexual content to ensure user safety and platform integrity. All forms of sexual content are prohibited. The following content is prohibited on the Platform:
               </p>
               <ul className="list-disc pl-6 space-y-2">
                 <li>Pornographic, sexually explicit, or suggestive material.</li>
@@ -268,7 +268,7 @@ Last updated: July 28, 2026`}
           body: (
             <>
               <p className="mb-4">
-                The Platform prohibits the deliberate sharing of false, defamatory, or misleading content, whether in public or private communications. This includes any material created to deceive users or known to be untrue. We do not tolerate fabricated news, hoaxes, or manipulated mediaâ€”whether text, audio, or videoâ€”that could harm individuals, disrupt democratic processes, enable fraud, or incite conflict.
+                The Platform prohibits the deliberate sharing of false, defamatory, or misleading content, whether in public or private communications. This includes any material created to deceive users or known to be untrue. We do not tolerate fabricated news, hoaxes, or manipulated media—whether text, audio, or video—that could harm individuals, disrupt democratic processes, enable fraud, or incite conflict.
               </p>
               <p>
                 We take action against content that uses false claims to damage reputations or influence financial or political outcomes. While satire and parody are welcome, they must be clearly identifiable and not intended to mislead or deceive. Users are encouraged to verify their sources and present information truthfully.
@@ -392,7 +392,7 @@ Last updated: July 28, 2026`}
           heading: "24. Guideline Updates & Policy Modifications",
           body: (
             <p>
-              We regularly review and update these Community Guidelines to better serve our community. If there are significant changes, we will notify users through official channels such as SMS or WhatsApp. By continuing to use SoloHearts after any updates, you agree to the revised Community Guidelines. We also encourage you to check these Community Guidelines periodically to stay informed.
+              We regularly review and update these Community Guidelines to better serve our community. If there are significant changes, we will notify users through official channels such as SMS or WhatsApp. By continuing to use QPair after any updates, you agree to the revised Community Guidelines. We also encourage you to check these Community Guidelines periodically to stay informed.
             </p>
           )
         },
@@ -414,45 +414,45 @@ Last updated: July 28, 2026`}
                 This indemnification obligation survives the termination of these Terms.
               </p>
               <p className="mb-4">
-                Apart from the foregoing actions that we may take in light of violation of our guidelines and policies, your acts or omissions on SoloHearts may also attract civil or criminal liability from other individual users/regulators/legal authorities. Please see below an illustrative, non-exhaustive and indicative list of laws read in conjunction with Rule 3(1)(b) of IT Rules, 2021 that may be attracted against you:
+                Apart from the foregoing actions that we may take in light of violation of our guidelines and policies, your acts or omissions on QPair may also attract civil or criminal liability from other individual users/regulators/legal authorities. Please see below an illustrative, non-exhaustive and indicative list of laws read in conjunction with Rule 3(1)(b) of IT Rules, 2021 that may be attracted against you:
               </p>
               <ul className="list-disc pl-6 space-y-2 mb-4">
                 <li>
-                  <span className="font-semibold">Infringing on personal data</span> â€” Digital Personal Data Protection Act, 2023 [Section 33(1)]
+                  <span className="font-semibold">Infringing on personal data</span> — Digital Personal Data Protection Act, 2023 [Section 33(1)]
                 </li>
                 <li>
                   <span className="font-semibold">
                     Promoting enmity between different groups on grounds of religion, race, place of birth, residence, language, etc., and doing acts prejudicial to maintenance of harmony; making imputations, assertions prejudicial to national integration; threatening national security; outraging religious feelings
-                  </span> â€” Bharatiya Nyaya Sanhita, 2023 [Sections 196, 197, 299, 353]; Information Technology Act, 2000 [Section 66F]
+                  </span> — Bharatiya Nyaya Sanhita, 2023 [Sections 196, 197, 299, 353]; Information Technology Act, 2000 [Section 66F]
                 </li>
                 <li>
                   <span className="font-semibold">
                     Inserting malware to computer code
-                  </span> â€” Information Technology Act, 2000 [Section 66]
+                  </span> — Information Technology Act, 2000 [Section 66]
                 </li>
                 <li>
                   <span className="font-semibold">
                     Infringing intellectual property rights such as trademarks and copyright
-                  </span> â€” The Trade Marks Act, 1999 [Section 29]; The Copyright Act, 1957 [Section 51]
+                  </span> — The Trade Marks Act, 1999 [Section 29]; The Copyright Act, 1957 [Section 51]
                 </li>
                 <li>
-                  <span className="font-semibold">Offences against women</span> â€” Bharatiya Nyaya Sanhita, 2023 [Sections 77, 79, 294]; Information Technology Act, 2000 [Sections 66E, 66 and 67B]; Indecent Representation of Women (Prohibition) Act, 1986 [Sections 3, 4 and 6]
+                  <span className="font-semibold">Offences against women</span> — Bharatiya Nyaya Sanhita, 2023 [Sections 77, 79, 294]; Information Technology Act, 2000 [Sections 66E, 66 and 67B]; Indecent Representation of Women (Prohibition) Act, 1986 [Sections 3, 4 and 6]
                 </li>
                 <li>
-                  <span className="font-semibold">Offences harming children</span> â€” The Information Technology Act, 2000 [Section 67B]; The Protection of Children From Sexual Offences Act, 2012 [Sections 13, 14 and 15]
+                  <span className="font-semibold">Offences harming children</span> — The Information Technology Act, 2000 [Section 67B]; The Protection of Children From Sexual Offences Act, 2012 [Sections 13, 14 and 15]
                 </li>
                 <li>
                   <span className="font-semibold">
                     Offence of threatening or criminally intimidating another person
-                  </span> â€” Bharatiya Nyaya Sanhita, 2023 [Sections 351, 352]
+                  </span> — Bharatiya Nyaya Sanhita, 2023 [Sections 351, 352]
                 </li>
                 <li>
-                  <span className="font-semibold">Offence of defamation</span> â€” Bharatiya Nyaya Sanhita, 2023 [Section 319]; Information Technology Act, 2000 [66C and 66D]
+                  <span className="font-semibold">Offence of defamation</span> — Bharatiya Nyaya Sanhita, 2023 [Section 319]; Information Technology Act, 2000 [66C and 66D]
                 </li>
                 <li>
                   <span className="font-semibold">
                     Offence of circulating misinformation or fake news
-                  </span> â€” Bharatiya Nyaya Sanhita, 2023 [Sections 212, 336 and 353]
+                  </span> — Bharatiya Nyaya Sanhita, 2023 [Sections 212, 336 and 353]
                 </li>
               </ul>
               <p>

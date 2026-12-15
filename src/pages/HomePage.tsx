@@ -19,6 +19,7 @@ export default function HomePage({ onNavigate }: { onNavigate: (path: string) =>
   };
 
   const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
+    if (window.innerWidth < 1024) return;
     setPointer({
       x: (e.clientX / window.innerWidth) * 100,
       y: (e.clientY / window.innerHeight) * 100,
@@ -30,38 +31,47 @@ export default function HomePage({ onNavigate }: { onNavigate: (path: string) =>
     <div
       onMouseMove={handleMouseMove}
       onMouseLeave={() => setPointer((p) => ({ ...p, active: false }))}
-      className="min-h-screen bg-[#F7F3EE] text-[#3B0B1A] flex flex-col font-sans selection:bg-[#9B223C] selection:text-white relative"
+      className="min-h-screen bg-[#FAF7FF] text-[#16072E] flex flex-col font-sans selection:bg-[#FF007A] selection:text-white relative"
     >
       {/* Global Ambient Background Layer (Fixed Across Entire Site) */}
       <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden">
         {/* Soft Editorial Dot Grid */}
         <div className="absolute inset-0 bg-editorial-dots opacity-70" />
 
-        {/* Drifting Warm Peach-Champagne Glow Orb */}
+        {/* Lightweight Static Gradient Wash for Mobile (Zero Blur Cost) */}
         <div
-          className="absolute -top-32 -left-32 w-[620px] h-[620px] rounded-full blur-[110px] animate-ambient-one"
+          className="md:hidden absolute inset-0"
           style={{
             background:
-              "radial-gradient(circle, rgba(235, 165, 145, 0.24) 0%, rgba(247, 201, 186, 0.08) 55%, transparent 80%)",
+              "radial-gradient(circle at 15% 15%, rgba(255, 0, 122, 0.08), transparent 45%), radial-gradient(circle at 85% 55%, rgba(109, 0, 255, 0.08), transparent 50%)",
           }}
         />
 
-        {/* Drifting Rose-Crimson Glow Orb */}
+        {/* Drifting Magenta-Rose Glow Orb (Desktop / Tablet) */}
         <div
-          className="absolute top-[38%] -right-40 w-[640px] h-[640px] rounded-full blur-[120px] animate-ambient-two"
+          className="hidden md:block absolute -top-32 -left-32 w-[620px] h-[620px] rounded-full blur-[110px] animate-ambient-one"
           style={{
             background:
-              "radial-gradient(circle, rgba(207, 69, 92, 0.14) 0%, rgba(155, 34, 60, 0.05) 55%, transparent 80%)",
+              "radial-gradient(circle, rgba(255, 0, 122, 0.12) 0%, rgba(255, 133, 192, 0.06) 55%, transparent 80%)",
           }}
         />
 
-        {/* Bottom Warm Wine-Rose Glow */}
+        {/* Drifting Royal Violet Glow Orb (Desktop / Tablet) */}
         <div
-          className="absolute -bottom-40 left-1/4 w-[580px] h-[580px] rounded-full blur-[120px] animate-ambient-one"
+          className="hidden md:block absolute top-[38%] -right-40 w-[640px] h-[640px] rounded-full blur-[120px] animate-ambient-two"
+          style={{
+            background:
+              "radial-gradient(circle, rgba(109, 0, 255, 0.12) 0%, rgba(168, 0, 214, 0.05) 55%, transparent 80%)",
+          }}
+        />
+
+        {/* Bottom Soft Violet-Pink Glow (Desktop / Tablet) */}
+        <div
+          className="hidden md:block absolute -bottom-40 left-1/4 w-[580px] h-[580px] rounded-full blur-[120px] animate-ambient-one"
           style={{
             animationDelay: "4s",
             background:
-              "radial-gradient(circle, rgba(180, 90, 110, 0.12) 0%, rgba(235, 165, 145, 0.06) 55%, transparent 80%)",
+              "radial-gradient(circle, rgba(168, 0, 214, 0.1) 0%, rgba(255, 0, 122, 0.05) 55%, transparent 80%)",
           }}
         />
 
@@ -70,7 +80,7 @@ export default function HomePage({ onNavigate }: { onNavigate: (path: string) =>
           <div
             className="hidden lg:block absolute inset-0 transition-opacity duration-500"
             style={{
-              background: `radial-gradient(480px circle at ${pointer.x}% ${pointer.y}%, rgba(207, 69, 92, 0.075), transparent 70%)`,
+              background: `radial-gradient(480px circle at ${pointer.x}% ${pointer.y}%, rgba(109, 0, 255, 0.07), transparent 70%)`,
             }}
           />
         )}
@@ -92,7 +102,7 @@ export default function HomePage({ onNavigate }: { onNavigate: (path: string) =>
         {/* Community Stories */}
         <TestimonialsSection />
 
-        {/* About Digitalraiz & QPair */}
+        {/* About QPair */}
         <CompanyDetails onOpenContact={scrollToDownload} />
 
         {/* App Download Split-Screen Call Showcase */}
