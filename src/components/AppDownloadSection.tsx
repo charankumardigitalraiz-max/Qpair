@@ -95,10 +95,9 @@ export default function AppDownloadSection({ onOpenContact }: { onOpenContact: (
                 </span>
               </button>
 
-              <a
-                href="https://play.google.com/store/apps/details?id=com.talkraiz.app"
-                target="_blank"
-                rel="noopener noreferrer"
+              <button
+                type="button"
+                onClick={onOpenContact}
                 className="px-6 py-3.5 rounded-xl bg-white hover:bg-[#FAF7FF] text-[#16072E] border border-[#6D00FF]/25 text-xs font-semibold flex items-center gap-3 shadow-sm hover:-translate-y-0.5 transition-all cursor-pointer"
               >
                 <svg className="w-5 h-5 shrink-0" viewBox="0 0 24 24">
@@ -111,7 +110,7 @@ export default function AppDownloadSection({ onOpenContact }: { onOpenContact: (
                   <span className="block text-[9px] text-[#5B4B73] font-medium">Get it on</span>
                   <span className="block text-sm font-bold">Google Play</span>
                 </span>
-              </a>
+              </button>
             </div>
 
             <div className="flex items-center justify-center gap-4 text-xs text-[#5B4B73] pt-1">

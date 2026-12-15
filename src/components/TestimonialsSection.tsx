@@ -72,7 +72,7 @@ export default function TestimonialsSection() {
     <section
       ref={sectionRef}
       id="stories"
-      className="relative py-14 sm:py-20 bg-[#FAF7FF] text-[#16072E] overflow-hidden border-t border-[#6D00FF]/10"
+      className="relative py-14 sm:py-12 bg-[#FAF7FF] text-[#16072E] overflow-hidden border-t border-[#6D00FF]/10"
     >
       {/* Delicate Orbital Curve & Glowing Magenta Dot */}
       <svg

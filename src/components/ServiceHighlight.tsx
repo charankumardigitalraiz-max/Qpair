@@ -14,6 +14,7 @@ export default function ServiceHighlight({ onOpenContact }: { onOpenContact: () 
   });
 
   const handleCardMouseMove = (index: number, e: React.MouseEvent<HTMLDivElement>) => {
+    if (window.innerWidth < 1024) return;
     const rect = e.currentTarget.getBoundingClientRect();
     const x = ((e.clientX - rect.left) / rect.width) * 100;
     const y = ((e.clientY - rect.top) / rect.height) * 100;
@@ -89,9 +90,8 @@ export default function ServiceHighlight({ onOpenContact }: { onOpenContact: () 
           </h2>
 
           <p className="text-[13px] sm:text-[15px] text-[#5B4B73] leading-relaxed max-w-xl mx-auto font-normal">
-            Beyond calls and messages &mdash; QPair is designed to make distance disappear with
-            studio-grade clarity, expressive live reactions, and spaces built just for the two of
-            you.
+            Beyond ordinary calling &mdash; QPair delivers 1080p HD video calls, noise-free Opus
+            audio calls, and seamless device switching built just for the two of you.
           </p>
         </div>
 
@@ -125,7 +125,7 @@ export default function ServiceHighlight({ onOpenContact }: { onOpenContact: () 
                 <div className="flex items-center justify-between text-[11px] font-medium text-[#5B4B73]">
                   <span className="truncate pr-2">
                     <span className="font-serif italic font-semibold text-[#6D00FF] mr-1">01</span>
-                    &mdash; Studio-Lit Video &amp; AR Glow
+                    &mdash; 1-on-1 HD Video Call
                   </span>
                   <span className="text-[#FF007A]/70 group-hover:translate-x-1 transition-transform shrink-0">
                     &rsaquo;
@@ -133,19 +133,19 @@ export default function ServiceHighlight({ onOpenContact }: { onOpenContact: () 
                 </div>
 
                 <h3 className="text-lg sm:text-[19px] font-bold text-[#16072E] tracking-tight leading-snug lg:min-h-[52px]">
-                  Look &amp; Sound Natural in Any Light
+                  Crystal-Clear 1080p Video Calls
                 </h3>
 
                 <p className="text-xs sm:text-[13px] text-[#5B4B73] leading-relaxed">
                   Adaptive low-light enhancement, subtle AR warmth filters, and 60fps clarity make
-                  late-night catch-ups feel like you&rsquo;re sitting in the same room.
+                  every video call feel like you&rsquo;re sitting in the same room.
                 </p>
               </div>
 
               <div className="pt-1">
                 <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/90 backdrop-blur-md border border-[#6D00FF]/15 text-[10px] font-semibold text-[#4A2078] tracking-wide shadow-2xs">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#FF007A] animate-pulse" />
-                  Adaptive Low-Light &bull; 60fps
+                  1080p HD Video &bull; 60fps
                 </span>
               </div>
             </div>
@@ -184,7 +184,7 @@ export default function ServiceHighlight({ onOpenContact }: { onOpenContact: () 
                   </div>
                 </div>
 
-                <div className="col-span-7 rounded-xl bg-white/25 md:backdrop-blur-2xl border border-white/80 shadow-[inset_0_1px_2px_rgba(255,255,255,0.9)] relative overflow-hidden">
+                <div className="col-span-7 rounded-xl bg-white/25 md:backdrop-blur-2xl border border-white/80 shadow-[inset_0_1px_2px_rgba(255,255,255,0.9)] relative overflow-hidden p-2 flex flex-col justify-between">
                   <div
                     className="absolute inset-0 animate-pulse-glow"
                     style={{
@@ -192,6 +192,13 @@ export default function ServiceHighlight({ onOpenContact }: { onOpenContact: () 
                         "radial-gradient(circle at 52% 45%, rgba(255,255,255,0.95) 0%, rgba(255,205,235,0.45) 52%, transparent 82%)",
                     }}
                   />
+                  <div className="relative z-10 flex items-center justify-between">
+                    <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-[#16072E]/70 text-[8px] font-semibold text-white">
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#FF007A] animate-pulse" />
+                      HD LIVE
+                    </span>
+                    <div className="w-7 h-9 rounded-lg bg-gradient-to-br from-[#6D00FF]/80 to-[#FF007A]/80 border border-white/70 shadow-sm" />
+                  </div>
                   <div className="absolute -inset-6 bg-gradient-to-tr from-transparent via-white/55 to-transparent animate-glass-sheen pointer-events-none" />
                 </div>
 
@@ -266,7 +273,7 @@ export default function ServiceHighlight({ onOpenContact }: { onOpenContact: () 
                 <div className="flex items-center justify-between text-[11px] font-medium text-[#5B4B73]">
                   <span className="truncate pr-2">
                     <span className="font-serif italic font-semibold text-[#6D00FF] mr-1">02</span>
-                    &mdash; Live Reactions &amp; Voice Notes
+                    &mdash; Crystal Audio &amp; Voice Calls
                   </span>
                   <span className="text-[#FF007A]/70 group-hover:translate-x-1 transition-transform shrink-0">
                     &rsaquo;
@@ -274,19 +281,19 @@ export default function ServiceHighlight({ onOpenContact }: { onOpenContact: () 
                 </div>
 
                 <h3 className="text-lg sm:text-[19px] font-bold text-[#16072E] tracking-tight leading-snug lg:min-h-[52px]">
-                  Feel the Moment While You Talk
+                  Zero-Noise Opus HD Audio Calls
                 </h3>
 
                 <p className="text-xs sm:text-[13px] text-[#5B4B73] leading-relaxed">
-                  Send floating heart reactions mid-call, drop crisp Opus HD voice notes when
-                  you&rsquo;re on the move, and share moments without breaking the flow.
+                  AI-powered noise cancellation isolates your voice from busy caf&eacute;s or
+                  traffic, delivering warm, studio-grade audio calls and voice rooms.
                 </p>
               </div>
 
               <div className="pt-1">
                 <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/90 backdrop-blur-md border border-[#6D00FF]/15 text-[10px] font-semibold text-[#4A2078] tracking-wide shadow-2xs">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#FF007A] animate-pulse" />
-                  Live Reactions &bull; Opus HD
+                  Opus HD Audio &bull; 99% Noise Cancel
                 </span>
               </div>
             </div>
@@ -317,14 +324,15 @@ export default function ServiceHighlight({ onOpenContact }: { onOpenContact: () 
                   }}
                   className="px-4 py-1.5 rounded-full bg-gradient-to-r from-[#FF007A] to-[#6D00FF] text-white text-[11px] font-medium shadow-[0_12px_24px_-6px_rgba(109,0,255,0.45)] hover:scale-105 transition-transform cursor-pointer"
                 >
-                  Good things take time ♥
+                  Voice Call Connected ♥
                 </button>
                 <span className="px-4 py-1.5 rounded-full bg-white/95 backdrop-blur-md text-[#16072E] text-[11px] font-medium border border-white shadow-[0_10px_20px_-6px_rgba(22,7,46,0.14)]">
-                  You too ♥
+                  Studio Audio &bull; Active
                 </span>
               </div>
 
               <div className="relative z-20 w-full rounded-full bg-white/90 md:backdrop-blur-2xl border border-white px-4 py-2.5 shadow-[0_16px_34px_-8px_rgba(22,7,46,0.18),inset_0_1px_1px_rgba(255,255,255,0.9)] flex items-center gap-3">
+                <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse shrink-0" />
                 <div className="flex-1 flex items-center gap-[2.5px] h-5">
                   {[28, 60, 92, 42, 78, 100, 52, 88, 38, 72, 95, 48, 76, 35, 64, 44, 70, 32].map(
                     (h, i) => (
@@ -338,13 +346,16 @@ export default function ServiceHighlight({ onOpenContact }: { onOpenContact: () 
                     )
                   )}
                 </div>
+                <span className="text-[10px] font-semibold text-[#5B4B73] tabular-nums shrink-0">
+                  04:18
+                </span>
                 <button
                   type="button"
                   onClick={(e) => {
                     e.stopPropagation();
                     setIsVoicePlaying((p) => !p);
                   }}
-                  aria-label={isVoicePlaying ? "Pause voice note" : "Play voice note"}
+                  aria-label={isVoicePlaying ? "Mute audio preview" : "Resume audio preview"}
                   className="w-6 h-6 rounded-full bg-[#16072E] text-white flex items-center justify-center shrink-0 shadow-sm hover:bg-[#6D00FF] transition-colors cursor-pointer"
                 >
                   {isVoicePlaying ? (
@@ -360,9 +371,11 @@ export default function ServiceHighlight({ onOpenContact }: { onOpenContact: () 
               </div>
 
               <div className="relative z-10 rounded-xl bg-white/75 backdrop-blur-xl border border-white/85 px-4 py-2.5 flex items-center justify-between text-[11px] text-[#5B4B73] shadow-xs">
-                <span>Type a message</span>
-                <span className="w-5 h-5 rounded-full bg-gradient-to-br from-[#FF007A] to-[#6D00FF] text-white flex items-center justify-center text-[9px]">
-                  ↗
+                <span className="font-medium">AI Noise Cancellation Active</span>
+                <span className="w-5 h-5 rounded-full bg-gradient-to-br from-[#FF007A] to-[#6D00FF] text-white flex items-center justify-center">
+                  <svg className="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z" />
+                  </svg>
                 </span>
               </div>
             </div>
@@ -396,7 +409,7 @@ export default function ServiceHighlight({ onOpenContact }: { onOpenContact: () 
                 <div className="flex items-center justify-between text-[11px] font-medium text-[#5B4B73]">
                   <span className="truncate pr-2">
                     <span className="font-serif italic font-semibold text-[#6D00FF] mr-1">03</span>
-                    &mdash; Seamless Anywhere Handoff
+                    &mdash; Seamless Network Sync
                   </span>
                   <span className="text-[#FF007A]/70 group-hover:translate-x-1 transition-transform shrink-0">
                     &rsaquo;
@@ -404,19 +417,19 @@ export default function ServiceHighlight({ onOpenContact }: { onOpenContact: () 
                 </div>
 
                 <h3 className="text-lg sm:text-[19px] font-bold text-[#16072E] tracking-tight leading-snug lg:min-h-[52px]">
-                  Switch Devices, Never Drop a Word
+                  Zero-Drop Calls on Any Network
                 </h3>
 
                 <p className="text-xs sm:text-[13px] text-[#5B4B73] leading-relaxed">
-                  Start on Wi-Fi at home, step outside onto 5G, or move from phone to web &mdash;
-                  QPair keeps your call and conversation flowing effortlessly.
+                  Start on Wi-Fi at home and step outside onto 5G &mdash; adaptive bitrate keeps
+                  your video and audio calls smooth, private, and uninterrupted.
                 </p>
               </div>
 
               <div className="pt-1">
                 <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/90 backdrop-blur-md border border-[#6D00FF]/15 text-[10px] font-semibold text-[#4A2078] tracking-wide shadow-2xs">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#FF007A] animate-pulse" />
-                  Zero-Drop Sync &bull; iOS &amp; Android
+                  Wi-Fi &amp; 5G Sync &bull; &lt;150ms
                 </span>
               </div>
             </div>
@@ -457,10 +470,13 @@ export default function ServiceHighlight({ onOpenContact }: { onOpenContact: () 
                   className="w-16 h-32 rounded-[15px] p-[2px] bg-gradient-to-b from-[#8B7CA8] to-[#281A45] shadow-[0_16px_28px_-8px_rgba(22,7,46,0.42)]"
                   style={{ transform: "rotateY(18deg) rotateZ(-4deg)" }}
                 >
-                  <div className="w-full h-full rounded-[13px] bg-gradient-to-b from-[#280954] to-[#110326] flex items-center justify-center relative overflow-hidden">
-                    <div className="w-8 h-8 rounded-full border border-[#FF85C0]/45 flex items-center justify-center">
-                      <div className="w-3.5 h-3.5 rounded-full bg-[#FF007A]/70 blur-[1px] animate-pulse" />
+                  <div className="w-full h-full rounded-[13px] bg-gradient-to-b from-[#280954] to-[#110326] flex flex-col items-center justify-center gap-1 relative overflow-hidden">
+                    <div className="w-8 h-8 rounded-full border border-[#FF85C0]/45 flex items-center justify-center text-[#FF85C0]">
+                      <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8.111 16.404a5.5 5.5 0 017.778 0M12 20h.01m-7.08-7.071c3.904-3.905 10.236-3.905 14.141 0M1.394 9.393c5.857-5.857 15.355-5.857 21.213 0" />
+                      </svg>
                     </div>
+                    <span className="text-[7px] font-semibold text-white/75 tracking-wide">WI-FI</span>
                   </div>
                 </div>
               </div>
@@ -492,12 +508,18 @@ export default function ServiceHighlight({ onOpenContact }: { onOpenContact: () 
                   style={{ transform: "rotateY(-18deg) rotateZ(4deg)" }}
                 >
                   <div
-                    className="w-full h-full rounded-[13px] relative overflow-hidden"
+                    className="w-full h-full rounded-[13px] relative overflow-hidden flex flex-col items-center justify-center gap-1"
                     style={{
                       background:
                         "linear-gradient(135deg, #16072E 0%, #3A0B78 55%, #FF007A 100%)",
                     }}
                   >
+                    <div className="w-8 h-8 rounded-full bg-white/15 border border-white/30 flex items-center justify-center text-white">
+                      <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                      </svg>
+                    </div>
+                    <span className="text-[7px] font-semibold text-white/85 tracking-wide">5G • AES-256</span>
                     <div className="absolute -bottom-3 -right-3 w-16 h-16 rounded-full bg-[#FF85C0]/40 blur-md animate-pulse-glow" />
                   </div>
                 </div>

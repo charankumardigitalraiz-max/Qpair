@@ -17,8 +17,7 @@ interface PolicyLayoutProps {
 
 export default function PolicyLayout({ title, subtitle, icon, sections }: PolicyLayoutProps) {
   const handleOpenContact = () => {
-    window.location.hash = "contact";
-    window.location.pathname = "/";
+    window.location.href = "/#download";
   };
 
   const handleOpenPolicy = (type: PolicyType) => {
@@ -60,10 +59,30 @@ export default function PolicyLayout({ title, subtitle, icon, sections }: Policy
             ))}
 
             <div className="pt-6 border-t border-slate-200 text-sm text-slate-500 flex flex-col sm:flex-row items-center justify-between gap-4">
-              <span>Have questions about this policy?</span>
+              <div>
+                <span className="block">Have questions about this policy?</span>
+                <a
+                  href="mailto:vamsi0qpair@gmail.com"
+                  className="text-xs font-semibold text-[#6D00FF] hover:text-[#FF007A] hover:underline transition-colors"
+                >
+                  vamsi0qpair@gmail.com
+                </a>
+              </div>
+
+              {/* Mobile: Direct Native Mail App */}
               <a
-                href="mailto:vamsi0qpair@gmail.com"
-                className="btn-brand px-6 py-2.5 rounded-xl text-xs font-bold text-white shadow-md shadow-[#6D00FF]/20 hover:scale-105 transition-all"
+                href="mailto:vamsi0qpair@gmail.com?subject=QPair%20Support"
+                className="md:hidden btn-brand px-6 py-2.5 rounded-xl text-xs font-bold text-white shadow-md shadow-[#6D00FF]/20 hover:scale-105 transition-all inline-flex items-center justify-center"
+              >
+                Contact Support Team
+              </a>
+
+              {/* Desktop / Web: Direct Gmail Compose */}
+              <a
+                href="https://mail.google.com/mail/?view=cm&fs=1&to=vamsi0qpair@gmail.com&su=QPair%20Support"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hidden md:inline-flex btn-brand px-6 py-2.5 rounded-xl text-xs font-bold text-white shadow-md shadow-[#6D00FF]/20 hover:scale-105 transition-all items-center justify-center"
               >
                 Contact Support Team
               </a>

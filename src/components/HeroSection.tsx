@@ -555,10 +555,9 @@ export default function HeroSection({ onOpenContact }: { onOpenContact: () => vo
                   </span>
                 </button>
 
-                <a
-                  href="https://play.google.com/store/apps/details?id=com.talkraiz.app"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <button
+                  type="button"
+                  onClick={onOpenContact}
                   className="inline-flex items-center gap-3 px-5 py-2.5 rounded-xl bg-white/95 hover:bg-white border border-[#6D00FF]/20 hover:border-[#FF007A] text-left text-[#16072E] shadow-[0_10px_24px_-8px_rgba(22,7,46,0.14)] hover:shadow-[0_14px_28px_-8px_rgba(109,0,255,0.24)] hover:-translate-y-0.5 transition-all cursor-pointer"
                 >
                   <svg className="w-5 h-5 shrink-0" viewBox="0 0 24 24">
@@ -571,7 +570,7 @@ export default function HeroSection({ onOpenContact }: { onOpenContact: () => vo
                     <span className="block text-[9px] text-[#5B4B73] font-semibold uppercase tracking-wider">Get it on</span>
                     <span className="block text-[13px] font-bold text-[#16072E]">Google Play</span>
                   </span>
-                </a>
+                </button>
               </div>
             </div>
           </div>

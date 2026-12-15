@@ -282,7 +282,7 @@ Last updated: July 28, 2026`}
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 my-4">
                 <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-xs space-y-1">
                   <p className="font-bold text-slate-900 text-sm mb-1">Grievance Officer</p>
-                  <p><strong>Name:</strong> Mr. Suman Akula</p>
+                  <p><strong>Name:</strong> Sameer</p>
                   <p><strong>Email:</strong> <a href="mailto:vamsi0qpair@gmail.com" className="text-[#CF455C] font-semibold hover:underline">vamsi0qpair@gmail.com</a></p>
                   <p><strong>Address:</strong> ACROPOLIX TECHNOLOGIES PRIVATE LIMITED, H.No. 2-22-310/39/C/2, Flat No. 202, Addagutta, Bhagyanagar Colony, Hyderabad, Telangana 500072, India</p>
                   <p><strong>Office Hours:</strong> 10:30 AM to 07:00 PM</p>
